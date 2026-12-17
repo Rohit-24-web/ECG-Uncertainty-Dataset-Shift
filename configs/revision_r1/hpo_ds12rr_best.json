@@ -1,0 +1,28 @@
+{
+  "Kachuee2018+RR": {
+    "hp": {
+      "learning_rate": 0.0003,
+      "weight_decay": 0.0,
+      "dropout": 0.1,
+      "batch_size": 128,
+      "class_weight_power": 0.5
+    },
+    "val_macro_f1": 0.6060826652769894,
+    "default_val_macro_f1": 0.4829845356920655,
+    "n_trials": 8,
+    "is_default": false
+  },
+  "ResNet1D+RR": {
+    "hp": {
+      "learning_rate": 0.001,
+      "weight_decay": 0.0,
+      "dropout": 0.1,
+      "batch_size": 128,
+      "class_weight_power": 0.5
+    },
+    "val_macro_f1": 0.5468151901332471,
+    "default_val_macro_f1": 0.4945878568924942,
+    "n_trials": 8,
+    "is_default": false
+  }
+}

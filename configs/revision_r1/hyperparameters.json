@@ -1,0 +1,17 @@
+{
+  "source": "<ECG_PROJECT_ROOT>/outputs/results/logs/hpo_ds12_best.json",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 128,
+  "class_weight_power": 0.5,
+  "dropout": 0.3,
+  "epochs_max": 40,
+  "early_stopping_patience": 8,
+  "optimizer": "AdamW, cosine schedule",
+  "mc_samples": 20,
+  "channels": [
+    32,
+    64,
+    128
+  ]
+}

@@ -1,0 +1,12 @@
+property,MIT-BIH (ID),PTB-XL (external)
+Source,Kaggle mirror (Kachuee et al.),PTB-XL waveforms (hea_mat)
+Role,train / val / test,external-domain evaluation
+Beat-level labels,"yes (AAMI EC57, 5 classes)",NO - record-level diagnoses only
+Native sampling rate,125 Hz (mirror),[500] Hz
+Leads,1 (MLII-derived),12 (lead II used)
+Input representation,187 samples @ 125 Hz,187 samples @ 125 Hz (resampled)
+Train beats,74420,-
+Validation beats,13134,-
+Test beats,21892,9295
+Records used,n/a (pre-segmented mirror),1859
+Patient identifiers,absent - split is INTRA-patient,not required (unlabeled use)

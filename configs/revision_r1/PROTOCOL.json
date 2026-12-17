@@ -1,0 +1,160 @@
+{
+  "frozen_at": "2026-12-07 12:02:32 IST",
+  "sha256": "cbecf1b4a537978731f38cab5bed23f328df94430aa9c1bcd3d7851fe65b7bf7",
+  "protocol": {
+    "version": "R1-2026.12.03",
+    "arms": {
+      "A_wave": {
+        "name": "A_wave",
+        "feature_set": "wave",
+        "pipeline": "default",
+        "n_ch": 1,
+        "n_rr": 0,
+        "causal": true,
+        "latency": "none"
+      },
+      "B_rr8": {
+        "name": "B_rr8",
+        "feature_set": "rr8",
+        "pipeline": "default",
+        "n_ch": 1,
+        "n_rr": 8,
+        "causal": false,
+        "latency": "next beat + whole record (offline)"
+      },
+      "C_rr_causal": {
+        "name": "C_rr_causal",
+        "feature_set": "rr_causal",
+        "pipeline": "default",
+        "n_ch": 1,
+        "n_rr": 6,
+        "causal": true,
+        "latency": "none"
+      },
+      "D_ctx_full_rr8": {
+        "name": "D_ctx_full_rr8",
+        "feature_set": "ctx_full",
+        "pipeline": "default",
+        "n_ch": 4,
+        "n_rr": 8,
+        "causal": false,
+        "latency": "next beat + whole record (offline)"
+      },
+      "E_ctx_causal": {
+        "name": "E_ctx_causal",
+        "feature_set": "ctx_causal",
+        "pipeline": "default",
+        "n_ch": 4,
+        "n_rr": 6,
+        "causal": true,
+        "latency": "none"
+      },
+      "F_rr_causal_shuffled": {
+        "name": "F_rr_causal_shuffled",
+        "feature_set": "rr_causal_shuffled",
+        "pipeline": "default",
+        "n_ch": 1,
+        "n_rr": 6,
+        "causal": true,
+        "latency": "none"
+      },
+      "G_wave_pwave": {
+        "name": "G_wave_pwave",
+        "feature_set": "wave",
+        "pipeline": "window=centered",
+        "n_ch": 1,
+        "n_rr": 0,
+        "causal": true,
+        "latency": "none"
+      },
+      "H_rr_causal_pwave": {
+        "name": "H_rr_causal_pwave",
+        "feature_set": "rr_causal",
+        "pipeline": "window=centered",
+        "n_ch": 1,
+        "n_rr": 6,
+        "causal": true,
+        "latency": "none"
+      }
+    },
+    "backbone": "ResNet1D (manuscript), first conv widened to the number of channels; hyper-parameters = the DS-1-validation choice for ResNet1D (hpo_ds12_best.json)",
+    "splits": {
+      "ds12": "train DS-1 minus validation records, validate on 114,115,122,201,207, test DS-2 (22 records)",
+      "cv": "DS-1 22 records in 5 record-level folds; 3 inner-validation records drawn from the training folds",
+      "swap": "train DS-2 (5 records held out for validation), test DS-1",
+      "agg": "train DS-1 + 37 INCART records, test DS-2, 35 held-out INCART records, SVDB",
+      "det": "ds12 with Pan-Tompkins R peaks for every database"
+    },
+    "seeds": {
+      "main": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "cv": [
+        0,
+        1,
+        2
+      ],
+      "aux": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "selection_rule": "primary model = candidate arm with the highest pooled out-of-fold macro-F1 in DS-1 cross-validation (E1). DS-2 is never used for a choice. Candidates: B_rr8, C_rr_causal, D_ctx_full_rr8, E_ctx_causal, G_wave_pwave, H_rr_causal_pwave; a causal-only choice among C_rr_causal, E_ctx_causal, G_wave_pwave, H_rr_causal_pwave",
+    "comparisons": [
+      {
+        "a": "C_rr_causal",
+        "b": "A_wave",
+        "question": "causal RR vs waveform only"
+      },
+      {
+        "a": "B_rr8",
+        "b": "C_rr_causal",
+        "question": "non-causal vs causal RR"
+      },
+      {
+        "a": "C_rr_causal",
+        "b": "F_rr_causal_shuffled",
+        "question": "RR timing vs shuffled RR"
+      },
+      {
+        "a": "E_ctx_causal",
+        "b": "C_rr_causal",
+        "question": "causal context vs causal RR"
+      },
+      {
+        "a": "D_ctx_full_rr8",
+        "b": "B_rr8",
+        "question": "full (non-causal) context vs non-causal RR"
+      },
+      {
+        "a": "D_ctx_full_rr8",
+        "b": "E_ctx_causal",
+        "question": "non-causal vs causal context"
+      },
+      {
+        "a": "G_wave_pwave",
+        "b": "A_wave",
+        "question": "P-wave window vs R-start window"
+      },
+      {
+        "a": "H_rr_causal_pwave",
+        "b": "C_rr_causal",
+        "question": "P-wave window + causal RR vs causal RR"
+      }
+    ],
+    "multiplicity": "Holm within each protocol",
+    "statistical_unit": "record (patient); two-level bootstrap, 2000 resamples"
+  }
+}

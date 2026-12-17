@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental reproducibility package, please cite it using the metadata below."
+title: "What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Controlled, Patient-Independent Benchmark of Uncertainty and Feature-Space Detectors — Experimental Results and Reproducibility Materials"
+version: "1.0.0"
+doi: "10.5281/zenodo.25327600"
+repository-code: "https://github.com/Rohit-24-web/ECG-Uncertainty-Dataset-Shift"
+license: "MIT"
+date-released: "2026-12-17"
+authors:
+  - family-names: "P"
+    given-names: "Rohit"
+    affiliation: "Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India"
+  - family-names: "S. J."
+    given-names: "Rithikkaa"
+    affiliation: "Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India"
+  - family-names: "T. M."
+    given-names: "Amirthalakshmi"
+    affiliation: "Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India"
+  - family-names: "S. G."
+    given-names: "Rahul"
+    affiliation: "Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India"
+keywords:
+  - Electrocardiogram
+  - ECG
+  - Arrhythmia classification
+  - Predictive uncertainty
+  - Dataset shift
+  - Out-of-distribution detection
+  - RR intervals
+  - Temporal context
+  - Monte Carlo dropout
+  - Feature-space detectors
+  - Reproducibility
+  - Deep learning
+  - Cross-dataset evaluation
+type: software

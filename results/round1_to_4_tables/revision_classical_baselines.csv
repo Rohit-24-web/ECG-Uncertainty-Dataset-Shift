@@ -1,0 +1,5 @@
+model,best_params,val_macro_f1,test_macro_f1,test_balanced_accuracy
+LogReg,{'C': 10.0},0.4680951989122441,0.4628532279013042,0.7527069214717501
+DecisionTree,"{'max_depth': None, 'min_samples_leaf': 1}",0.7823468028515753,0.7691957464822774,0.7615673643597545
+RandomForest,"{'n_estimators': 300, 'max_depth': None, 'min_samples_leaf': 3}",0.8624824535189746,0.8489294597883739,0.8051017232152621
+MLP,"{'hidden_layer_sizes': (128, 64), 'alpha': 0.001}",0.8423865017075778,0.8353079191840613,0.7880502880410011

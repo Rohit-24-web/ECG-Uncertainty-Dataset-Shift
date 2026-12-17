@@ -1,0 +1,26 @@
+{
+  "decided_at": "2026-12-07 12:35:27",
+  "rule": "primary model = candidate arm with the highest pooled out-of-fold macro-F1 in DS-1 cross-validation (E1). DS-2 is never used for a choice. Candidates: B_rr8, C_rr_causal, D_ctx_full_rr8, E_ctx_causal, G_wave_pwave, H_rr_causal_pwave; a causal-only choice among C_rr_causal, E_ctx_causal, G_wave_pwave, H_rr_causal_pwave",
+  "primary": {
+    "arm": "C_rr_causal",
+    "cv_macro_f1": 0.5071422608928046,
+    "candidates": {
+      "B_rr8": 0.4921,
+      "C_rr_causal": 0.5071,
+      "D_ctx_full_rr8": 0.4587,
+      "E_ctx_causal": 0.4872,
+      "G_wave_pwave": 0.3954,
+      "H_rr_causal_pwave": 0.446
+    }
+  },
+  "causal": {
+    "arm": "C_rr_causal",
+    "cv_macro_f1": 0.5071422608928046,
+    "candidates": {
+      "C_rr_causal": 0.5071,
+      "E_ctx_causal": 0.4872,
+      "G_wave_pwave": 0.3954,
+      "H_rr_causal_pwave": 0.446
+    }
+  }
+}

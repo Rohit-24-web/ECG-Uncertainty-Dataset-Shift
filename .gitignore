@@ -1,0 +1,11 @@
+/data/
+/outputs/
+checkpoints/
+*.pt
+*.npz
+*.csv.gz
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

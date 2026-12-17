@@ -1,0 +1,13 @@
+model,label,protocol,mean,std,count
+Acharya2017,Acharya2017-DS12,inter-patient (DS1/DS2),0.3763,0.0076,5
+BiLSTM,BiLSTM,intra-patient (Kaggle),0.8875,0.0072,10
+BiLSTM,BiLSTM-DS12,inter-patient (DS1/DS2),0.4256,0.0205,5
+ECGNet,ECGNet,intra-patient (Kaggle),0.8109,0.0047,10
+ECGNet,ECGNet-DS12,inter-patient (DS1/DS2),0.3986,0.0238,5
+Kachuee2018,Kachuee2018-DS12,inter-patient (DS1/DS2),0.4247,0.0227,5
+Kachuee2018,Kachuee2018-published-protocol-DS12,inter-patient (DS1/DS2),0.4138,0.0437,5
+PlainCNN1D,PlainCNN1D,intra-patient (Kaggle),0.8602,0.0076,10
+PlainCNN1D,PlainCNN1D-DS12,inter-patient (DS1/DS2),0.3741,0.0292,5
+ResNet1D,ResNet1D,intra-patient (Kaggle),0.9125,0.0038,10
+ResNet1D,ResNet1D-DS12,inter-patient (DS1/DS2),0.3894,0.0376,5
+SNGP_ResNet1D,SNGP-ResNet1D-DS12,inter-patient (DS1/DS2),0.3613,0.0184,5

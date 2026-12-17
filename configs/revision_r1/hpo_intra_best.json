@@ -1,0 +1,80 @@
+{
+  "Acharya2017": {
+    "hp": {
+      "learning_rate": 0.003,
+      "weight_decay": 0.001,
+      "dropout": 0.3,
+      "batch_size": 256,
+      "class_weight_power": 1.0
+    },
+    "val_macro_f1": 0.9088763131421445,
+    "default_val_macro_f1": 0.8449728743977107,
+    "n_trials": 12,
+    "is_default": false
+  },
+  "BiLSTM": {
+    "hp": {
+      "learning_rate": 0.003,
+      "weight_decay": 0.0,
+      "dropout": 0.3,
+      "batch_size": 128,
+      "class_weight_power": 0.5
+    },
+    "val_macro_f1": 0.9412203799686598,
+    "default_val_macro_f1": 0.9213862026541236,
+    "n_trials": 12,
+    "is_default": false
+  },
+  "ECGNet": {
+    "hp": {
+      "learning_rate": 0.003,
+      "weight_decay": 0.001,
+      "dropout": 0.1,
+      "batch_size": 128,
+      "class_weight_power": 0.25
+    },
+    "val_macro_f1": 0.9006967383355825,
+    "default_val_macro_f1": 0.8570811746821076,
+    "n_trials": 12,
+    "is_default": false
+  },
+  "Kachuee2018": {
+    "hp": {
+      "learning_rate": 0.003,
+      "weight_decay": 0.0001,
+      "dropout": 0.3,
+      "batch_size": 256,
+      "class_weight_power": 1.0
+    },
+    "val_macro_f1": 0.9376139169905352,
+    "default_val_macro_f1": 0.9236526556510952,
+    "n_trials": 12,
+    "is_default": false
+  },
+  "PlainCNN1D": {
+    "hp": {
+      "learning_rate": 0.003,
+      "weight_decay": 0.0001,
+      "dropout": 0.3,
+      "batch_size": 256,
+      "class_weight_power": 0.25
+    },
+    "val_macro_f1": 0.8997325747365833,
+    "default_val_macro_f1": 0.8886685854818014,
+    "n_trials": 12,
+    "is_default": false
+  },
+  "ResNet1D": {
+    "hp": {
+      "learning_rate": 0.001,
+      "weight_decay": 0.001,
+      "dropout": 0.3,
+      "batch_size": 128,
+      "class_weight_power": 0.25
+    },
+    "val_macro_f1": 0.9417085162335898,
+    "default_val_macro_f1": 0.935360332617351,
+    "n_trials": 12,
+    "is_default": false
+  }
+}

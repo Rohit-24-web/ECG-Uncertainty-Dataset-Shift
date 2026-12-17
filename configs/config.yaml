@@ -1,0 +1,80 @@
+# ECG uncertainty-aware arrhythmia classification - master configuration
+# All magic numbers live here. Nothing downstream should hard-code these.
+
+paths:
+  # Set to null to trigger automatic discovery under /kaggle/input
+  data_root: null
+  mitbih_dir: null          # auto-discovered (shayanfazeli/heartbeat)
+  ptbxl_dir: null           # auto-discovered (must contain waveform .dat/.hea)
+  output_root: "/kaggle/working/ecg_project"
+
+representation:
+  # Chosen to match the native format of the Kaggle MIT-BIH mirror (Kachuee et al. 2018).
+  # PTB-XL is resampled INTO this representation so both datasets share one input format.
+  sampling_rate: 125        # Hz
+  input_length: 187         # samples (~1.5 s)
+  n_leads: 1
+  ptbxl_lead: "II"          # closest analogue to MIT-BIH MLII
+  beat_window_rr_factor: 1.2  # window = 1.2 * median RR, starting at R-peak, zero-padded
+
+preprocessing:
+  bandpass_low: 0.5         # Hz
+  bandpass_high: 40.0       # Hz
+  filter_order: 4
+  normalization: "per_beat_minmax"   # matches mirror's [0,1] per-beat scaling; leakage-free
+  min_beats_per_record: 5
+  # signal-quality control
+  max_flatline_fraction: 0.5
+  reject_nonfinite: true
+
+data:
+  num_classes: 5
+  class_names: ["N", "S", "V", "F", "Q"]
+  class_names_long: ["Normal", "Supraventricular ectopic", "Ventricular ectopic",
+                     "Fusion", "Unknown/Paced"]
+  val_fraction: 0.15        # carved out of the mirror's train file
+  split_strategy: "stratified_random"   # see README: patient IDs are NOT recoverable
+  ptbxl_ood_max_records: 2000
+  ptbxl_ood_beats_per_record: 5
+
+training:
+  batch_size: 256
+  eval_batch_size: 512
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  epochs: 40
+  patience: 8
+  num_workers: 2
+  amp: true                 # mixed precision (CUDA only)
+  grad_clip: 5.0
+  imbalance: "class_weight"   # one of: none | class_weight | balanced_sampler
+  # Exponent on inverse-frequency weights. 1.0 = full inverse frequency (can
+  # collapse to the rarest class early in training); 0.5 = square-root weighting.
+  # Selected on VALIDATION macro-F1 by experiments/select_imbalance.py.
+  class_weight_power: 0.5
+  monitor: "val_macro_f1"
+
+model:
+  dropout: 0.3
+  channels: [32, 64, 128]
+  kernel_sizes: [7, 5, 3]
+  attn_heads: 4
+  attn_dim_reduction: 4
+
+uncertainty:
+  mc_samples: 20            # raise to 50+ for final runs if time allows
+  primary_score: "predictive_entropy"   # entropy | variance | variation_ratio
+  calibration_bins: 15
+  temperature_scaling: true
+
+rejection:
+  # Threshold is selected on VALIDATION data only, then frozen.
+  target_selective_risk: 0.02
+  coverage_grid_step: 0.05
+
+experiment:
+  seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  sanity_seeds: [0]
+  sanity_subset: 2000
+  sanity_epochs: 2
+  deterministic: true

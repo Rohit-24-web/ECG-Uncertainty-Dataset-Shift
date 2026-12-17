@@ -1,0 +1,2 @@
+label,macro_f1_mean,macro_f1_std,macro_f1_count,balanced_accuracy_mean,balanced_accuracy_std,balanced_accuracy_count,accuracy_mean,accuracy_std,accuracy_count,ece_mean,ece_std,ece_count,aurc_mean,aurc_std,aurc_count,acc_at_cov90_mean,acc_at_cov90_std,acc_at_cov90_count,acc_at_cov80_mean,acc_at_cov80_std,acc_at_cov80_count,ood_auroc_mean,ood_auroc_std,ood_auroc_count,train_time_s_mean,train_time_s_std,train_time_s_count
+SNGP-ResNet1D,0.9301,0.0053,5,0.9152,0.0084,5,0.9878,0.001,5,0.0069,0.0011,5,0.0011,0.0001,5,0.9977,0.0002,5,0.9984,0.0001,5,0.7011,0.023,5,140.952,31.6815,5
