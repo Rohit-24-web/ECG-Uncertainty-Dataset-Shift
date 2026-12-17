@@ -17,7 +17,7 @@ python tests/sanity_check.py
 ## 2. Inspecting Existing Results Without Retraining
 All completed experimental tables, statistical analyses, and logs are already available without running GPU training:
 - **GitHub repository (`results/`):** Contains 113 summary, per-seed, paired-test, and bootstrap CSV tables (`results/round1_to_4_tables/` and `results/revision_r1_tables/`).
-- **Zenodo archive:** Contains the complete JSON run logs, figures, frozen `PROTOCOL.json`, `selection.json`, `data_integrity.json`, `provenance_ds2_vs_context.json`, and beat-level prediction files.
+- **Figshare archive (https://doi.org/10.6084/m9.figshare.35364391):** Contains the complete JSON run logs, figures, frozen `PROTOCOL.json`, `selection.json`, `data_integrity.json`, `provenance_ds2_vs_context.json`, and beat-level prediction files.
 - **Mapping to manuscript:** See `RESULTS_INDEX.csv` for the exact table/figure-to-file mapping.
 
 ## 3. Prediction-File Availability & Provenance Disclosure

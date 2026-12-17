@@ -1,6 +1,6 @@
 # Dataset Sources and Access Conditions
 
-No raw ECG waveforms or third-party dataset files are redistributed in this Zenodo release. Researchers wishing to re-run preprocessing, training, or evaluation from scratch must obtain the original datasets directly from their official repositories under the applicable licenses and access conditions below.
+No raw ECG waveforms or third-party dataset files are redistributed in the accompanying Figshare release. Researchers wishing to re-run preprocessing, training, or evaluation from scratch must obtain the original datasets directly from their official repositories under the applicable licenses and access conditions below.
 
 | Dataset | Official Source / URL | Role in Study | Verified License & Access Conditions |
 |---|---|---|---|
