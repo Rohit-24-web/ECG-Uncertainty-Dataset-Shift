@@ -3,7 +3,7 @@
 **Manuscript Status:** Under major revision (Manuscript ID: `make-4730214`, *Machine Learning and Knowledge Extraction*, MDPI; not yet accepted or published)  
 **Authors:** Rohit P, Rithikkaa S. J., Amirthalakshmi T. M., Rahul S. G.  
 **Affiliation:** Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India  
-**Experimental Data & Predictions (Figshare):** https://doi.org/10.6084/m9.figshare.35364391 *(DOI reserved on Figshare draft `35364391`; pending public publication; release v1.0.1)*
+**Experimental Data & Predictions (Figshare):** https://doi.org/10.6084/m9.figshare.35364391 *(DOI reserved on Figshare draft `35364391`; pending public publication; release v1.0.2)*
 
 ---
 
@@ -73,7 +73,7 @@ Full mathematical and implementation details are in [METHODS_DETAILS.md](METHODS
 
 The release includes the complete set of 750 indexed Revision R1 prediction files and the available Round 4 beat-level prediction outputs. For the E7 random-seed extension experiments, aggregate results, per-run result files and supporting implementation are provided. The additional 50 individual E7 prediction arrays are not included in this release.
 
-Large `.npz` and `.csv.gz` prediction archives (`1.27 GiB`) are hosted on Figshare (https://doi.org/10.6084/m9.figshare.35364391, pending publication) rather than GitHub.
+Large `.npz` and `.csv.gz` prediction archives (`~1.27 GiB`) are hosted on Figshare (https://doi.org/10.6084/m9.figshare.35364391, pending publication) rather than GitHub. Solely to accommodate network upload limits (`300s` per-part server timeout), the 750 Revision R1 `.npz` files are distributed on Figshare as 52 logical sub-archives (`ecg_predictions_r1_*.zip`, `10.6–29.6 MiB` each); every individual `.npz` array is byte-identical and can be restored and SHA-256 verified using `reconstruct_predictions.py` and `PREDICTION_ARCHIVE_INDEX.csv` (see `PREDICTION_ARCHIVE_RECONSTRUCTION.md`).
 
 ## 8. Installation & Reproducibility
 
