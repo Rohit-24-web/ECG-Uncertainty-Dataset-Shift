@@ -1,9 +1,9 @@
-# What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Controlled, Patient-Independent Benchmark of Uncertainty and Feature-Space Detectors
+# What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Aware Benchmark of Uncertainty and Feature-Space Detectors
 
 **Manuscript Status:** Under major revision (Manuscript ID: `make-4730214`, *Machine Learning and Knowledge Extraction*, MDPI; not yet accepted or published)  
 **Authors:** Rohit P, Rithikkaa S. J., Amirthalakshmi T. M., Rahul S. G.  
 **Affiliation:** Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India  
-**Experimental Data & Predictions (Figshare):** https://doi.org/10.6084/m9.figshare.35364391 *(DOI reserved on Figshare draft `35364391`; pending public publication; release v1.0.2)*
+**Experimental Data & Predictions (Figshare):** https://doi.org/10.6084/m9.figshare.35364391 *(Figshare dataset `35364391`; synchronized with release `v1.0.3`)*
 
 ---
 
@@ -14,12 +14,12 @@ Deep neural networks trained on ECG beats report >98% accuracy within standard s
 2. **Preprocessing mismatches** between pre-segmented benchmarks (Kaggle MIT-BIH mirror) and custom pipelines applied to external databases.
 3. **Same-patient train/test overlap**, which makes the reference test set unusually familiar to the model.
 
-This codebase implements a confound-controlled, patient-independent benchmark across four ECG databases, evaluates 11 shift scores plus SNGP, isolates preprocessing vs. patient vs. database shift via a one-factor ablation ("shift ladder"), diagnoses per-record S-beat errors, and evaluates causal vs. non-causal RR-interval and temporal-context models under a frozen revision protocol (`R1-2026.12.03`).
+This codebase implements a confound-aware benchmark across four ECG databases, evaluates 11 shift scores plus SNGP, isolates preprocessing vs. patient vs. database shift via a one-factor ablation ("shift ladder"), diagnoses per-record S-beat errors, and evaluates causal vs. non-causal RR-interval and temporal-context models under a frozen revision protocol (`R1-2026.12.03`).
 
 ## 2. Key Contributions
 
-- **Confound-controlled shift-detection benchmark:** Evaluates 11 scores from 4 families (softmax outputs, MC dropout, deep ensembles + last-layer Laplace, Mahalanobis/kNN/GDA feature-space detectors) plus SNGP across PTB-XL, INCART, and SVDB alongside class-composition, same-patients preprocessing, familiarity, and unseen-patient controls, plus a one-factor preprocessing shift ladder (`E6`).
-- **Patient-independent beat classification with causal RR features (`E1`–`E5`):** Compares causal (past-only) and non-causal RR features, neighbouring-beat context, and a P-wave-inclusive window across 5 patient sets (DS-1 5-fold CV, DS-1→DS-2, swapped DS-2→DS-1, INCART, SVDB) and DS-1+INCART dataset aggregation.
+- **Confound-aware shift-detection benchmark:** Evaluates 11 scores from 4 families (softmax outputs, MC dropout, deep ensembles + last-layer Laplace, Mahalanobis/kNN/GDA feature-space detectors) plus SNGP across PTB-XL, INCART, and SVDB alongside class-composition, same-patients preprocessing, familiarity, and unseen-patient controls, plus a one-factor preprocessing shift ladder (`E6`).
+- **Record-split beat classification with causal RR features (`E1`–`E5`):** Compares causal (past-only) and non-causal RR features, neighbouring-beat context, and a P-wave-inclusive window across 5 record sets (DS-1 5-fold CV, DS-1→DS-2, swapped DS-2→DS-1, INCART, SVDB) and DS-1+INCART dataset aggregation.
 - **Per-record error diagnosis (Round 4):** Traces 81.2% of missed S beats in DS-2 to Record 232 (where 77.6% S-beat prevalence breaks record-level RR normalization) and 93.3% of F beats to Record 213.
 - **Selective classification & error detection:** Shows that uncertainty scores still rank misclassified beats above correct beats on INCART and SVDB (`error-detection AUROC` up to `0.94`).
 
@@ -73,7 +73,7 @@ Full mathematical and implementation details are in [METHODS_DETAILS.md](METHODS
 
 The release includes the complete set of 750 indexed Revision R1 prediction files and the available Round 4 beat-level prediction outputs. For the E7 random-seed extension experiments, aggregate results, per-run result files and supporting implementation are provided. The additional 50 individual E7 prediction arrays are not included in this release.
 
-Large `.npz` and `.csv.gz` prediction archives (`~1.27 GiB`) are hosted on Figshare (https://doi.org/10.6084/m9.figshare.35364391, pending publication) rather than GitHub. Solely to accommodate network upload limits (`300s` per-part server timeout), the 750 Revision R1 `.npz` files are distributed on Figshare as 52 logical sub-archives (`ecg_predictions_r1_*.zip`, `10.6–29.6 MiB` each); every individual `.npz` array is byte-identical and can be restored and SHA-256 verified using `reconstruct_predictions.py` and `PREDICTION_ARCHIVE_INDEX.csv` (see `PREDICTION_ARCHIVE_RECONSTRUCTION.md`).
+Large `.npz` and `.csv.gz` prediction archives (`~1.27 GiB`) are hosted on Figshare (https://doi.org/10.6084/m9.figshare.35364391) rather than GitHub. Solely to accommodate network upload limits (`300s` per-part server timeout), the 750 Revision R1 `.npz` files are distributed on Figshare as 52 logical sub-archives (`ecg_predictions_r1_*.zip`, `10.6–29.6 MiB` each); every individual `.npz` array is byte-identical and can be restored and SHA-256 verified using `reconstruct_predictions.py` and `PREDICTION_ARCHIVE_INDEX.csv` (see `PREDICTION_ARCHIVE_RECONSTRUCTION.md`).
 
 ## 8. Installation & Reproducibility
 
