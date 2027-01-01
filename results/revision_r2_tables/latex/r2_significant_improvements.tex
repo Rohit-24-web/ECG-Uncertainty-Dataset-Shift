@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Number of evaluation sets with a significant improvement}
+\label{tab:r2_e7_counts}
+\begin{tabular}{llllll}
+\hline
+protocol & question & n\_sets\_tested & n\_significant\_improvements & n\_significant\_deteriorations & sets\_improved \\
+\hline
+R1\_original\_corrected\_stats & causal RR vs waveform & 5 & 3 & 0 & CV (DS-1 out-of-fold); INCART; SVDB \\
+R1\_original\_corrected\_stats & non-causal RR vs causal RR & 5 & 0 & 0 & NA \\
+R1\_original\_corrected\_stats & causal context vs causal RR & 5 & 2 & 0 & SVDB; swap (DS-1) \\
+R1\_original\_corrected\_stats & full context vs non-causal RR & 5 & 2 & 0 & SVDB; swap (DS-1) \\
+R1\_original\_corrected\_stats & full context vs causal context & 5 & 1 & 1 & INCART \\
+R2\_strict & causal RR vs waveform & 5 & 3 & 0 & CV (DS-1 out-of-fold); INCART; SVDB \\
+R2\_strict & non-causal RR vs causal RR & 5 & 1 & 1 & DS-2 \\
+R2\_strict & causal context vs causal RR & 5 & 2 & 0 & SVDB; swap (DS-1) \\
+R2\_strict & full context vs non-causal RR & 5 & 2 & 0 & SVDB; swap (DS-1) \\
+R2\_strict & full context vs causal context & 5 & 0 & 1 & NA \\
+R2\_nested\_cv & causal RR vs waveform & 1 & 1 & 0 & nested CV (DS-1 out-of-fold) \\
+R2\_nested\_cv & non-causal RR vs causal RR & 1 & 0 & 0 & NA \\
+R2\_nested\_cv & causal context vs causal RR & 1 & 0 & 0 & NA \\
+R2\_nested\_cv & full context vs non-causal RR & 1 & 0 & 0 & NA \\
+R2\_nested\_cv & full context vs causal context & 1 & 0 & 0 & NA \\
+R1\_tables\_as\_published (R1 statistics) & causal RR vs waveform & 5 & 5 & 0 & CV (DS-1 out-of-fold); DS-2; INCART; SVDB; swap (DS-1) \\
+R1\_tables\_as\_published (R1 statistics) & non-causal RR vs causal RR & 5 & 0 & 0 & NA \\
+R1\_tables\_as\_published (R1 statistics) & causal context vs causal RR & 5 & 2 & 0 & SVDB; swap (DS-1) \\
+R1\_tables\_as\_published (R1 statistics) & full context vs non-causal RR & 5 & 3 & 0 & INCART; SVDB; swap (DS-1) \\
+R1\_tables\_as\_published (R1 statistics) & full context vs causal context & 5 & 1 & 1 & INCART \\
+\hline
+\end{tabular}
+\end{table}

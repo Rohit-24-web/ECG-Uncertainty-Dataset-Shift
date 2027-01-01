@@ -1,0 +1,9 @@
+Captured: 2027-01-01 14:06:35 IST
+Hostname: <WORKSTATION>
+OS: Linux-6.8.0-149-generic-x86_64-with-glibc2.35
+Python executable: <ECG_PROJECT_DIR>/env/bin/python
+Python version: 3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]
+GPU: NVIDIA GeForce RTX 3070, 595.112.07, 8192 MiB
+Isolated test overlay (not in env/): exceptiongroup-1.3.2.dist-info, iniconfig-2.3.1.dist-info, packaging-26.4.dist-info, pluggy-1.7.0.dist-info, pytest-9.2.0.dist-info, tomli-2.5.0.dist-info
+Workstation libexpat note: LD_PRELOAD=/lib/x86_64-linux-gnu/libexpat.so.1 scoped to R2 scripts/tmux only (see TROUBLESHOOTING.md and REPRODUCIBILITY.md).
+Credentials/tokens: intentionally omitted.

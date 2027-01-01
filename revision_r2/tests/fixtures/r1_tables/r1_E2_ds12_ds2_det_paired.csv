@@ -1,0 +1,9 @@
+protocol,eval,a,b,question,metric,difference,ci_low,ci_high,p_bootstrap,n_records,n_seeds_a,n_seeds_b,unit,p_holm
+E2_ds12,ds2_det,C_rr_causal,A_wave,causal RR vs waveform only,macro_f1,0.05653645290409315,0.02763396547058883,0.10187415417748615,0.0005,22,10,10,record (patient),0.004
+E2_ds12,ds2_det,B_rr8,C_rr_causal,non-causal vs causal RR,macro_f1,0.021765384837328594,-0.011640409479794776,0.037586482133094457,0.285,22,10,10,record (patient),1.0
+E2_ds12,ds2_det,C_rr_causal,F_rr_causal_shuffled,RR timing vs shuffled RR,macro_f1,0.038988103353434944,0.018379959996525978,0.07583318815934627,0.0005,22,10,10,record (patient),0.004
+E2_ds12,ds2_det,E_ctx_causal,C_rr_causal,causal context vs causal RR,macro_f1,0.0636238712759184,-0.0032934382286747255,0.10175758622063645,0.07,22,10,10,record (patient),0.42000000000000004
+E2_ds12,ds2_det,D_ctx_full_rr8,B_rr8,full (non-causal) context vs non-causal RR,macro_f1,0.026950088105512693,-0.017490042030334396,0.05733660364292458,0.249,22,10,10,record (patient),1.0
+E2_ds12,ds2_det,D_ctx_full_rr8,E_ctx_causal,non-causal vs causal context,macro_f1,-0.01490839833307711,-0.048862268879487775,0.017510745712482425,0.412,22,10,10,record (patient),1.0
+E2_ds12,ds2_det,G_wave_pwave,A_wave,P-wave window vs R-start window,macro_f1,0.0227944684897306,-0.019141878072651677,0.06658687433018927,0.257,22,10,10,record (patient),1.0
+E2_ds12,ds2_det,H_rr_causal_pwave,C_rr_causal,P-wave window + causal RR vs causal RR,macro_f1,0.012745861219712495,-0.021697761583091082,0.051574082423468594,0.581,22,10,10,record (patient),1.0

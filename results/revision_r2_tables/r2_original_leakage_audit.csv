@@ -1,0 +1,29 @@
+split,part_a,part_b,n_records_a,n_records_b,n_patients_a,n_patients_b,shared_records,shared_patients,shared_patient_ids,shared_record_ids,disjoint,note
+R1 E2 DS-1 -> DS-2,train,val,17,5,17,5,0,0,,,True,"201 in validation, 202 in test (same subject)"
+R1 E2 DS-1 -> DS-2,train,test,17,22,17,22,0,0,,,True,"201 in validation, 202 in test (same subject)"
+R1 E2 DS-1 -> DS-2,val,test,5,22,5,22,0,1,mitdb_p201_202,,False,"201 in validation, 202 in test (same subject)"
+R1 E3 swap DS-2 -> DS-1,train,val,17,5,17,5,0,0,,,True,"202 in training, 201 in test"
+R1 E3 swap DS-2 -> DS-1,train,test,17,22,17,22,0,1,mitdb_p201_202,,False,"202 in training, 201 in test"
+R1 E3 swap DS-2 -> DS-1,val,test,5,22,5,22,0,0,,,True,"202 in training, 201 in test"
+R1 E1 CV fold 0,train,val,14,3,14,3,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 0,train,test,14,5,14,5,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 0,val,test,3,5,3,5,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 1,train,val,14,3,14,3,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 1,train,test,14,5,14,5,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 1,val,test,3,5,3,5,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 2,train,val,15,3,15,3,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 2,train,test,15,4,15,4,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 2,val,test,3,4,3,4,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 3,train,val,15,3,15,3,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 3,train,test,15,4,15,4,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 3,val,test,3,4,3,4,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 4,train,val,15,3,15,3,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 4,train,test,15,4,15,4,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E1 CV fold 4,val,test,3,4,3,4,0,0,,,True,within DS-1 (202 absent): patient-disjoint; 201 retained
+R1 E5 aggregation,train,val,54,8,42,7,0,1,incart_p23,,False,record-level INCART split (superseded by R2-E2)
+R1 E5 aggregation,train,test_ds2,54,22,42,22,0,0,,,True,record-level INCART split (superseded by R2-E2)
+R1 E5 aggregation,train,test_incart,54,35,42,22,0,15,incart_p01;incart_p02;incart_p05;incart_p06;incart_p08;incart_p09;incart_p10;incart_p12;incart_p13;incart_p14;incart_p16;incart_p19;incart_p27;incart_p29;incart_p30,,False,record-level INCART split (superseded by R2-E2)
+R1 E5 aggregation,val,test_ds2,8,22,7,22,0,1,mitdb_p201_202,,False,record-level INCART split (superseded by R2-E2)
+R1 E5 aggregation,val,test_incart,8,35,7,22,0,1,incart_p28,,False,record-level INCART split (superseded by R2-E2)
+R1 E5 aggregation,test_ds2,test_incart,22,35,22,22,0,0,,,True,record-level INCART split (superseded by R2-E2)
+R1 E6 shift ladder reference,model_val,reference_ds2,5,22,5,22,0,1,mitdb_p201_202,,False,reference set DS-2 contains 202; model validated on 201

@@ -1,0 +1,2 @@
+protocol,eval,a,b,question,metric,difference,ci_low,ci_high,p_bootstrap,n_records,n_seeds_a,n_seeds_b,unit,p_holm
+E5_ds1only,ds2,E_ctx_causal,C_rr_causal,causal context vs causal RR,macro_f1,0.0673429581250154,0.0017989613701167308,0.10849648376775414,0.044,22,5,5,record (patient),0.044

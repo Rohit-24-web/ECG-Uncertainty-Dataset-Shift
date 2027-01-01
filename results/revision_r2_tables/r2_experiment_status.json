@@ -1,0 +1,101 @@
+{
+  "R2-E0 preflight": {
+    "started": "2026-12-31 16:40:43",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:21:40",
+    "data": "real",
+    "minutes": 0.16,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-P protocol/splits": {
+    "started": "2026-12-31 20:22:48",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:23:18",
+    "data": "real",
+    "minutes": 0.01,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E9 integrity": {
+    "started": "2026-12-31 20:22:49",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:23:18",
+    "data": "real",
+    "minutes": 0.47,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E1 strict MIT-BIH": {
+    "started": "2026-12-31 16:40:52",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:21:40",
+    "data": "real",
+    "minutes": 24.62,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E2 INCART aggregation": {
+    "started": "2026-12-31 15:24:25",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 16:40:42",
+    "data": "real",
+    "minutes": 12.23,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E8 R-peak": {
+    "started": "2026-12-31 15:36:39",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 16:40:42",
+    "data": "real",
+    "minutes": 24.43,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E6 shift ladder": {
+    "started": "2026-12-31 16:01:05",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 16:40:42",
+    "data": "real",
+    "minutes": 37.96,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E7 RR/context": {
+    "started": "2026-12-31 20:19:54",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:21:40",
+    "data": "real",
+    "minutes": 0.38,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E5 statistics": {
+    "started": "2026-12-31 20:20:17",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:21:40",
+    "data": "real",
+    "minutes": 0.88,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E3 nested CV": {
+    "started": "2026-12-31 17:05:29",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:21:40",
+    "data": "real",
+    "minutes": 188.47,
+    "detail": null,
+    "traceback": null
+  },
+  "R2-E4 familiar vs unseen": {
+    "started": "2026-12-31 20:13:57",
+    "status": "VALIDATED",
+    "updated": "2026-12-31 20:21:40",
+    "data": "real",
+    "minutes": 5.94,
+    "detail": null,
+    "traceback": null
+  }
+}

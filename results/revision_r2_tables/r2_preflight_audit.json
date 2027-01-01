@@ -1,0 +1,220 @@
+{
+  "r2_version": "R2-2026.12.31",
+  "time": "2026-12-31 16:40:43",
+  "paths": {
+    "project_root": "<ECG_PROJECT_DIR>",
+    "data_root": "<ECG_PROJECT_DIR>/data",
+    "r1_source": "<ECG_PROJECT_DIR>/project_source/ecg_project_revision",
+    "r1_outputs": "<ECG_PROJECT_DIR>/outputs/revision_r1",
+    "previous_results": "<ECG_PROJECT_DIR>/previous_results",
+    "old_outputs": "<ECG_PROJECT_DIR>/outputs",
+    "r2_outputs": "<ECG_PROJECT_DIR>/outputs/revision_r2",
+    "venv_python": "<ECG_PROJECT_DIR>/env/bin/python"
+  },
+  "output_root": "<ECG_PROJECT_DIR>/outputs/revision_r2",
+  "smoke_test": false,
+  "snapshot": {
+    "n_files": 46,
+    "missing": [],
+    "changed": [],
+    "extra": [],
+    "ok": true
+  },
+  "workstation_r1_source": {
+    "r1_source": "<ECG_PROJECT_DIR>/project_source/ecg_project_revision",
+    "identical": [
+      "configs/config.yaml",
+      "revision_r1/__init__.py",
+      "revision_r1/beats.py",
+      "revision_r1/features.py",
+      "revision_r1/models.py",
+      "revision_r1/run_r1.py",
+      "revision_r1/shift.py",
+      "revision_r1/stats.py",
+      "revision_r1/train.py",
+      "src/__init__.py",
+      "src/data/__init__.py",
+      "src/data/annotated_sources.py",
+      "src/data/beat_annotated.py",
+      "src/data/discovery.py",
+      "src/data/mitbih.py",
+      "src/data/ptbxl.py",
+      "src/data/rr_features.py",
+      "src/data/wfdb_mat.py",
+      "src/evaluation/__init__.py",
+      "src/evaluation/compute_cost.py",
+      "src/evaluation/leakage_audit.py",
+      "src/evaluation/metrics.py",
+      "src/evaluation/tables.py",
+      "src/models/__init__.py",
+      "src/models/architectures.py",
+      "src/models/classical.py",
+      "src/models/sngp.py",
+      "src/models/svm_baseline.py",
+      "src/preprocessing/__init__.py",
+      "src/preprocessing/signal_ops.py",
+      "src/restore.py",
+      "src/statistics/__init__.py",
+      "src/statistics/tests.py",
+      "src/training/__init__.py",
+      "src/training/trainer.py",
+      "src/uncertainty/__init__.py",
+      "src/uncertainty/calibration.py",
+      "src/uncertainty/mc_dropout.py",
+      "src/uncertainty/ood.py",
+      "src/uncertainty/ood_matched.py",
+      "src/uncertainty/rejection.py",
+      "src/uncertainty/shift_detectors.py",
+      "src/uncertainty/stratified_auroc.py",
+      "src/utils.py",
+      "src/visualization/__init__.py",
+      "src/visualization/figures.py"
+    ],
+    "different": [],
+    "absent": [],
+    "status": "identical"
+  },
+  "datasets": {
+    "directories": {
+      "mitdb": "<ECG_PROJECT_DIR>/data/physionet/mitdb",
+      "incart": "<ECG_PROJECT_DIR>/data/physionet/incart",
+      "svdb": "<ECG_PROJECT_DIR>/data/physionet/svdb"
+    },
+    "n_records": {
+      "mitdb": 48,
+      "incart": 75,
+      "svdb": 78
+    },
+    "incart_mapping": {
+      "n_records": 75,
+      "n_patients": 32,
+      "n_header_confirmed": 75,
+      "n_official_only": 0,
+      "official_source": "https://physionet.org/content/incartdb/1.0.0/files-patients-diagnoses.txt",
+      "complete": true
+    },
+    "ptbxl": {
+      "dir": "<ECG_PROJECT_DIR>/data/ptbxl/WFDB",
+      "n_records": 21837,
+      "metadata": null,
+      "patient_ids_available": false
+    },
+    "problems": {}
+  },
+  "hyperparameter_source": "<ECG_PROJECT_DIR>/outputs/revision_r1/hyperparameters.json",
+  "r1_artifacts": {
+    "n_checkpoints": 270,
+    "n_predictions": 750,
+    "expected": {
+      "checkpoints": 270,
+      "predictions": 750,
+      "checkpoints_by_experiment": {
+        "E1": 120,
+        "E2": 80,
+        "E3": 35,
+        "E4": 15,
+        "E5": 20
+      }
+    },
+    "by_experiment_checkpoints_predictions": {
+      "E1": [
+        120,
+        120
+      ],
+      "E2": [
+        80,
+        480
+      ],
+      "E3": [
+        35,
+        35
+      ],
+      "E4": [
+        15,
+        45
+      ],
+      "E5": [
+        20,
+        70
+      ]
+    },
+    "unreadable_checkpoints": [],
+    "incompatible_checkpoints": [],
+    "bad_predictions": [],
+    "predictions_with_beat_ids": 0
+  },
+  "reuse_plan": [
+    {
+      "experiment": "R2-E1 strict MIT-BIH",
+      "needs": "retraining",
+      "why": "201 is in R1's DS-1 validation set, 202 in R1's DS-2 test set and swap training set; every DS-1 CV fold contains 201",
+      "reuse": "R1 predictions for the original protocol and the test-only exclusion diagnostic (inference not needed)"
+    },
+    {
+      "experiment": "R2-E2 INCART aggregation",
+      "needs": "retraining",
+      "why": "R1 aggregation split shares 16 of 22 test patients with training/validation",
+      "reuse": "none (R1 E5 is superseded and reported only descriptively)"
+    },
+    {
+      "experiment": "R2-E3 nested CV",
+      "needs": "retraining (extended mode)",
+      "why": "new design",
+      "reuse": "none"
+    },
+    {
+      "experiment": "R2-E4 familiar vs unseen",
+      "needs": "retraining (extended mode)",
+      "why": "R1 models saw complete recordings",
+      "reuse": "none"
+    },
+    {
+      "experiment": "R2-E5 statistics",
+      "needs": "statistical recomputation",
+      "why": "patient clusters, no endpoint averaging",
+      "reuse": "all R1 prediction files"
+    },
+    {
+      "experiment": "R2-E6 shift ladder",
+      "needs": "inference + statistics",
+      "why": "scores not stored by R1; corrected intervals need per-seed scores",
+      "reuse": "R1 E2 checkpoints (A_wave, C_rr_causal, seeds 0-4) read only; strict models from E1"
+    },
+    {
+      "experiment": "R2-E7 RR/context",
+      "needs": "statistical recomputation",
+      "why": "corrected paired tests",
+      "reuse": "R1 predictions + E1 strict predictions"
+    },
+    {
+      "experiment": "R2-E8 R-peak",
+      "needs": "inference + retraining of detector-trained arms",
+      "why": "R1 matching not one-to-one; R1 files have no beat ids",
+      "reuse": "strict annotation-trained models from E1"
+    },
+    {
+      "experiment": "R2-E9 integrity",
+      "needs": "checks only",
+      "why": "",
+      "reuse": "all outputs"
+    }
+  ],
+  "runtime_estimate": {
+    "source": "270 R1 training logs",
+    "median_train_seconds_per_run": 14.075,
+    "n_training_runs_required": 175,
+    "n_training_runs_extended": 725,
+    "required_training_hours": 1.09,
+    "extended_training_hours": 4.54,
+    "statistics_note": "bootstrap is vectorised and exact; ~1-3 min per evaluation family at 5000 replicates on CPU",
+    "first_run_extraction_note": "beat extraction for ~25 pipeline/database combinations is cached after the first pass (~20-40 min once)",
+    "pilot": {
+      "device": "cuda",
+      "batch_size": 128,
+      "seconds_per_step": 0.00274,
+      "estimated_seconds_per_epoch_37k_beats": 0.79,
+      "estimated_seconds_per_run_15_epochs_plus_eval": 19.0
+    }
+  },
+  "gaps": []
+}

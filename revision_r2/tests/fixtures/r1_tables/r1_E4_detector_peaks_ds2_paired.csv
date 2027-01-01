@@ -1,0 +1,3 @@
+protocol,eval,a,b,question,metric,difference,ci_low,ci_high,p_bootstrap,n_records,n_seeds_a,n_seeds_b,unit,p_holm
+E4_detector_peaks,ds2,C_rr_causal,A_wave,causal RR vs waveform only,macro_f1,0.024082420999095466,0.006585347603247584,0.0731835020614686,0.006,22,5,5,record (patient),0.012
+E4_detector_peaks,ds2,E_ctx_causal,C_rr_causal,causal context vs causal RR,macro_f1,0.025609649699129877,-0.03315616852172944,0.0621083822058724,0.555,22,5,5,record (patient),0.555

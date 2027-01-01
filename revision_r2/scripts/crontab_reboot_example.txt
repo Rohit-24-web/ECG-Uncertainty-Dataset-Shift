@@ -1,0 +1,4 @@
+# OPTIONAL (not installed by R2). To resume automatically after a workstation reboot, add this
+# line with `crontab -e` (user amma). It starts the last mode again in tmux; finished runs are
+# skipped and interrupted runs continue from their last checkpoint.
+@reboot sleep 120 && bash <ECG_PROJECT_DIR>/revision_r2/resume_pipeline.sh >> <ECG_PROJECT_DIR>/outputs/revision_r2/logs/r2_reboot.log 2>&1

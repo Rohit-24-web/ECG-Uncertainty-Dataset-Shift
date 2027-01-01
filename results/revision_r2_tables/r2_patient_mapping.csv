@@ -1,0 +1,202 @@
+database,record,patient,grouping_unit,patient_number,header_patient,official_patient,source
+incart,I01,incart_p01,patient,1.0,1.0,1.0,header+official
+incart,I02,incart_p01,patient,1.0,1.0,1.0,header+official
+incart,I03,incart_p02,patient,2.0,2.0,2.0,header+official
+incart,I04,incart_p02,patient,2.0,2.0,2.0,header+official
+incart,I05,incart_p02,patient,2.0,2.0,2.0,header+official
+incart,I06,incart_p03,patient,3.0,3.0,3.0,header+official
+incart,I07,incart_p03,patient,3.0,3.0,3.0,header+official
+incart,I08,incart_p04,patient,4.0,4.0,4.0,header+official
+incart,I09,incart_p05,patient,5.0,5.0,5.0,header+official
+incart,I10,incart_p05,patient,5.0,5.0,5.0,header+official
+incart,I11,incart_p05,patient,5.0,5.0,5.0,header+official
+incart,I12,incart_p06,patient,6.0,6.0,6.0,header+official
+incart,I13,incart_p06,patient,6.0,6.0,6.0,header+official
+incart,I14,incart_p06,patient,6.0,6.0,6.0,header+official
+incart,I15,incart_p07,patient,7.0,7.0,7.0,header+official
+incart,I16,incart_p08,patient,8.0,8.0,8.0,header+official
+incart,I17,incart_p08,patient,8.0,8.0,8.0,header+official
+incart,I18,incart_p09,patient,9.0,9.0,9.0,header+official
+incart,I19,incart_p09,patient,9.0,9.0,9.0,header+official
+incart,I20,incart_p10,patient,10.0,10.0,10.0,header+official
+incart,I21,incart_p10,patient,10.0,10.0,10.0,header+official
+incart,I22,incart_p10,patient,10.0,10.0,10.0,header+official
+incart,I23,incart_p11,patient,11.0,11.0,11.0,header+official
+incart,I24,incart_p11,patient,11.0,11.0,11.0,header+official
+incart,I25,incart_p12,patient,12.0,12.0,12.0,header+official
+incart,I26,incart_p12,patient,12.0,12.0,12.0,header+official
+incart,I27,incart_p13,patient,13.0,13.0,13.0,header+official
+incart,I28,incart_p13,patient,13.0,13.0,13.0,header+official
+incart,I29,incart_p14,patient,14.0,14.0,14.0,header+official
+incart,I30,incart_p14,patient,14.0,14.0,14.0,header+official
+incart,I31,incart_p14,patient,14.0,14.0,14.0,header+official
+incart,I32,incart_p14,patient,14.0,14.0,14.0,header+official
+incart,I33,incart_p15,patient,15.0,15.0,15.0,header+official
+incart,I34,incart_p15,patient,15.0,15.0,15.0,header+official
+incart,I35,incart_p16,patient,16.0,16.0,16.0,header+official
+incart,I36,incart_p16,patient,16.0,16.0,16.0,header+official
+incart,I37,incart_p16,patient,16.0,16.0,16.0,header+official
+incart,I38,incart_p17,patient,17.0,17.0,17.0,header+official
+incart,I39,incart_p17,patient,17.0,17.0,17.0,header+official
+incart,I40,incart_p18,patient,18.0,18.0,18.0,header+official
+incart,I41,incart_p18,patient,18.0,18.0,18.0,header+official
+incart,I42,incart_p19,patient,19.0,19.0,19.0,header+official
+incart,I43,incart_p19,patient,19.0,19.0,19.0,header+official
+incart,I44,incart_p20,patient,20.0,20.0,20.0,header+official
+incart,I45,incart_p20,patient,20.0,20.0,20.0,header+official
+incart,I46,incart_p20,patient,20.0,20.0,20.0,header+official
+incart,I47,incart_p21,patient,21.0,21.0,21.0,header+official
+incart,I48,incart_p21,patient,21.0,21.0,21.0,header+official
+incart,I49,incart_p22,patient,22.0,22.0,22.0,header+official
+incart,I50,incart_p22,patient,22.0,22.0,22.0,header+official
+incart,I51,incart_p23,patient,23.0,23.0,23.0,header+official
+incart,I52,incart_p23,patient,23.0,23.0,23.0,header+official
+incart,I53,incart_p23,patient,23.0,23.0,23.0,header+official
+incart,I54,incart_p24,patient,24.0,24.0,24.0,header+official
+incart,I55,incart_p24,patient,24.0,24.0,24.0,header+official
+incart,I56,incart_p24,patient,24.0,24.0,24.0,header+official
+incart,I57,incart_p25,patient,25.0,25.0,25.0,header+official
+incart,I58,incart_p25,patient,25.0,25.0,25.0,header+official
+incart,I59,incart_p26,patient,26.0,26.0,26.0,header+official
+incart,I60,incart_p26,patient,26.0,26.0,26.0,header+official
+incart,I61,incart_p26,patient,26.0,26.0,26.0,header+official
+incart,I62,incart_p27,patient,27.0,27.0,27.0,header+official
+incart,I63,incart_p27,patient,27.0,27.0,27.0,header+official
+incart,I64,incart_p27,patient,27.0,27.0,27.0,header+official
+incart,I65,incart_p28,patient,28.0,28.0,28.0,header+official
+incart,I66,incart_p28,patient,28.0,28.0,28.0,header+official
+incart,I67,incart_p28,patient,28.0,28.0,28.0,header+official
+incart,I68,incart_p29,patient,29.0,29.0,29.0,header+official
+incart,I69,incart_p29,patient,29.0,29.0,29.0,header+official
+incart,I70,incart_p30,patient,30.0,30.0,30.0,header+official
+incart,I71,incart_p30,patient,30.0,30.0,30.0,header+official
+incart,I72,incart_p31,patient,31.0,31.0,31.0,header+official
+incart,I73,incart_p31,patient,31.0,31.0,31.0,header+official
+incart,I74,incart_p32,patient,32.0,32.0,32.0,header+official
+incart,I75,incart_p32,patient,32.0,32.0,32.0,header+official
+mitdb,100,mitdb_p100,patient (201/202 grouped),,,,
+mitdb,101,mitdb_p101,patient (201/202 grouped),,,,
+mitdb,102,mitdb_p102,patient (201/202 grouped),,,,
+mitdb,103,mitdb_p103,patient (201/202 grouped),,,,
+mitdb,104,mitdb_p104,patient (201/202 grouped),,,,
+mitdb,105,mitdb_p105,patient (201/202 grouped),,,,
+mitdb,106,mitdb_p106,patient (201/202 grouped),,,,
+mitdb,107,mitdb_p107,patient (201/202 grouped),,,,
+mitdb,108,mitdb_p108,patient (201/202 grouped),,,,
+mitdb,109,mitdb_p109,patient (201/202 grouped),,,,
+mitdb,111,mitdb_p111,patient (201/202 grouped),,,,
+mitdb,112,mitdb_p112,patient (201/202 grouped),,,,
+mitdb,113,mitdb_p113,patient (201/202 grouped),,,,
+mitdb,114,mitdb_p114,patient (201/202 grouped),,,,
+mitdb,115,mitdb_p115,patient (201/202 grouped),,,,
+mitdb,116,mitdb_p116,patient (201/202 grouped),,,,
+mitdb,117,mitdb_p117,patient (201/202 grouped),,,,
+mitdb,118,mitdb_p118,patient (201/202 grouped),,,,
+mitdb,119,mitdb_p119,patient (201/202 grouped),,,,
+mitdb,121,mitdb_p121,patient (201/202 grouped),,,,
+mitdb,122,mitdb_p122,patient (201/202 grouped),,,,
+mitdb,123,mitdb_p123,patient (201/202 grouped),,,,
+mitdb,124,mitdb_p124,patient (201/202 grouped),,,,
+mitdb,200,mitdb_p200,patient (201/202 grouped),,,,
+mitdb,201,mitdb_p201_202,patient (201/202 grouped),,,,
+mitdb,202,mitdb_p201_202,patient (201/202 grouped),,,,
+mitdb,203,mitdb_p203,patient (201/202 grouped),,,,
+mitdb,205,mitdb_p205,patient (201/202 grouped),,,,
+mitdb,207,mitdb_p207,patient (201/202 grouped),,,,
+mitdb,208,mitdb_p208,patient (201/202 grouped),,,,
+mitdb,209,mitdb_p209,patient (201/202 grouped),,,,
+mitdb,210,mitdb_p210,patient (201/202 grouped),,,,
+mitdb,212,mitdb_p212,patient (201/202 grouped),,,,
+mitdb,213,mitdb_p213,patient (201/202 grouped),,,,
+mitdb,214,mitdb_p214,patient (201/202 grouped),,,,
+mitdb,215,mitdb_p215,patient (201/202 grouped),,,,
+mitdb,217,mitdb_p217,patient (201/202 grouped),,,,
+mitdb,219,mitdb_p219,patient (201/202 grouped),,,,
+mitdb,220,mitdb_p220,patient (201/202 grouped),,,,
+mitdb,221,mitdb_p221,patient (201/202 grouped),,,,
+mitdb,222,mitdb_p222,patient (201/202 grouped),,,,
+mitdb,223,mitdb_p223,patient (201/202 grouped),,,,
+mitdb,228,mitdb_p228,patient (201/202 grouped),,,,
+mitdb,230,mitdb_p230,patient (201/202 grouped),,,,
+mitdb,231,mitdb_p231,patient (201/202 grouped),,,,
+mitdb,232,mitdb_p232,patient (201/202 grouped),,,,
+mitdb,233,mitdb_p233,patient (201/202 grouped),,,,
+mitdb,234,mitdb_p234,patient (201/202 grouped),,,,
+svdb,800,svdb_r800,record,,,,
+svdb,801,svdb_r801,record,,,,
+svdb,802,svdb_r802,record,,,,
+svdb,803,svdb_r803,record,,,,
+svdb,804,svdb_r804,record,,,,
+svdb,805,svdb_r805,record,,,,
+svdb,806,svdb_r806,record,,,,
+svdb,807,svdb_r807,record,,,,
+svdb,808,svdb_r808,record,,,,
+svdb,809,svdb_r809,record,,,,
+svdb,810,svdb_r810,record,,,,
+svdb,811,svdb_r811,record,,,,
+svdb,812,svdb_r812,record,,,,
+svdb,820,svdb_r820,record,,,,
+svdb,821,svdb_r821,record,,,,
+svdb,822,svdb_r822,record,,,,
+svdb,823,svdb_r823,record,,,,
+svdb,824,svdb_r824,record,,,,
+svdb,825,svdb_r825,record,,,,
+svdb,826,svdb_r826,record,,,,
+svdb,827,svdb_r827,record,,,,
+svdb,828,svdb_r828,record,,,,
+svdb,829,svdb_r829,record,,,,
+svdb,840,svdb_r840,record,,,,
+svdb,841,svdb_r841,record,,,,
+svdb,842,svdb_r842,record,,,,
+svdb,843,svdb_r843,record,,,,
+svdb,844,svdb_r844,record,,,,
+svdb,845,svdb_r845,record,,,,
+svdb,846,svdb_r846,record,,,,
+svdb,847,svdb_r847,record,,,,
+svdb,848,svdb_r848,record,,,,
+svdb,849,svdb_r849,record,,,,
+svdb,850,svdb_r850,record,,,,
+svdb,851,svdb_r851,record,,,,
+svdb,852,svdb_r852,record,,,,
+svdb,853,svdb_r853,record,,,,
+svdb,854,svdb_r854,record,,,,
+svdb,855,svdb_r855,record,,,,
+svdb,856,svdb_r856,record,,,,
+svdb,857,svdb_r857,record,,,,
+svdb,858,svdb_r858,record,,,,
+svdb,859,svdb_r859,record,,,,
+svdb,860,svdb_r860,record,,,,
+svdb,861,svdb_r861,record,,,,
+svdb,862,svdb_r862,record,,,,
+svdb,863,svdb_r863,record,,,,
+svdb,864,svdb_r864,record,,,,
+svdb,865,svdb_r865,record,,,,
+svdb,866,svdb_r866,record,,,,
+svdb,867,svdb_r867,record,,,,
+svdb,868,svdb_r868,record,,,,
+svdb,869,svdb_r869,record,,,,
+svdb,870,svdb_r870,record,,,,
+svdb,871,svdb_r871,record,,,,
+svdb,872,svdb_r872,record,,,,
+svdb,873,svdb_r873,record,,,,
+svdb,874,svdb_r874,record,,,,
+svdb,875,svdb_r875,record,,,,
+svdb,876,svdb_r876,record,,,,
+svdb,877,svdb_r877,record,,,,
+svdb,878,svdb_r878,record,,,,
+svdb,879,svdb_r879,record,,,,
+svdb,880,svdb_r880,record,,,,
+svdb,881,svdb_r881,record,,,,
+svdb,882,svdb_r882,record,,,,
+svdb,883,svdb_r883,record,,,,
+svdb,884,svdb_r884,record,,,,
+svdb,885,svdb_r885,record,,,,
+svdb,886,svdb_r886,record,,,,
+svdb,887,svdb_r887,record,,,,
+svdb,888,svdb_r888,record,,,,
+svdb,889,svdb_r889,record,,,,
+svdb,890,svdb_r890,record,,,,
+svdb,891,svdb_r891,record,,,,
+svdb,892,svdb_r892,record,,,,
+svdb,893,svdb_r893,record,,,,
+svdb,894,svdb_r894,record,,,,

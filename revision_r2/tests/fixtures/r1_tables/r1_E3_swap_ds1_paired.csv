@@ -1,0 +1,8 @@
+protocol,eval,a,b,question,metric,difference,ci_low,ci_high,p_bootstrap,n_records,n_seeds_a,n_seeds_b,unit,p_holm
+E3_swap,ds1,C_rr_causal,A_wave,causal RR vs waveform only,macro_f1,0.050831282324655,0.012083115372389102,0.10714674293135289,0.006,22,5,5,record (patient),0.03
+E3_swap,ds1,B_rr8,C_rr_causal,non-causal vs causal RR,macro_f1,-0.002835591900720358,-0.024911796025584503,0.016582616927550385,0.862,22,5,5,record (patient),1.0
+E3_swap,ds1,E_ctx_causal,C_rr_causal,causal context vs causal RR,macro_f1,0.15219579204748912,0.054012438674341245,0.20001328967596757,0.001,22,5,5,record (patient),0.006
+E3_swap,ds1,D_ctx_full_rr8,B_rr8,full (non-causal) context vs non-causal RR,macro_f1,0.15532133479777,0.06963202802412229,0.20549662598199936,0.0005,22,5,5,record (patient),0.0035
+E3_swap,ds1,D_ctx_full_rr8,E_ctx_causal,non-causal vs causal context,macro_f1,0.0002899508495605163,-0.011723118253881065,0.03263232527274759,0.806,22,5,5,record (patient),1.0
+E3_swap,ds1,G_wave_pwave,A_wave,P-wave window vs R-start window,macro_f1,0.025110596598309887,-0.024794527823082634,0.07432212289013852,0.31,22,5,5,record (patient),1.0
+E3_swap,ds1,H_rr_causal_pwave,C_rr_causal,P-wave window + causal RR vs causal RR,macro_f1,0.0038586564413622404,-0.06431719732630932,0.06076917407227587,0.885,22,5,5,record (patient),1.0

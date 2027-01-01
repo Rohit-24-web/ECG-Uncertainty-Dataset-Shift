@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Patient-disjoint INCART aggregation: paired macro-F1 differences}
+\label{tab:r2_e2}
+\begin{tabular}{lllllllll}
+\hline
+eval & a & b & difference & ci\_low & ci\_high & p\_value & p\_holm & n\_clusters \\
+\hline
+incart\_test & C\_rr\_causal|aggregated & C\_rr\_causal|ds1only & 0.017 & -0.021 & 0.055 & 0.391 & 0.417 & 13 \\
+incart\_test & E\_ctx\_causal|aggregated & E\_ctx\_causal|ds1only & 0.016 & -0.013 & 0.036 & 0.208 & 0.417 & 13 \\
+ds2\_strict & C\_rr\_causal|aggregated & C\_rr\_causal|ds1only & 0.011 & -0.017 & 0.046 & 0.480 & 0.480 & 21 \\
+ds2\_strict & E\_ctx\_causal|aggregated & E\_ctx\_causal|ds1only & 0.053 & -0.004 & 0.084 & 0.051 & 0.103 & 21 \\
+svdb\_all & C\_rr\_causal|aggregated & C\_rr\_causal|ds1only & -0.041 & -0.067 & -0.016 & 0.001 & 0.002 & 78 \\
+svdb\_all & E\_ctx\_causal|aggregated & E\_ctx\_causal|ds1only & 0.025 & -0.001 & 0.050 & 0.052 & 0.052 & 78 \\
+\hline
+\end{tabular}
+\end{table}

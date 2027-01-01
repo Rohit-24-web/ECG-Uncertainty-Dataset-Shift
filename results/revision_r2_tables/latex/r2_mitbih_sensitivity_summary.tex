@@ -1,0 +1,110 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{MIT-BIH: original vs strict protocol (macro-F1, patient-cluster 95\% CI)}
+\label{tab:r2_e1}
+\begin{tabular}{llllllll}
+\hline
+protocol & eval & arm & n\_patients & macro\_f1 & macro\_f1\_ci\_low & macro\_f1\_ci\_high & n\_seeds \\
+\hline
+R2\_strict & ds2\_strict & A\_wave & 21 & 0.423 & 0.359 & 0.463 & 10 \\
+R2\_strict & ds2\_strict & B\_rr8 & 21 & 0.513 & 0.467 & 0.544 & 10 \\
+R2\_strict & ds2\_strict & C\_rr\_causal & 21 & 0.469 & 0.426 & 0.531 & 10 \\
+R2\_strict & ds2\_strict & D\_ctx\_full\_rr8 & 21 & 0.523 & 0.457 & 0.559 & 10 \\
+R2\_strict & ds2\_strict & E\_ctx\_causal & 21 & 0.529 & 0.458 & 0.594 & 10 \\
+R2\_strict & ds2\_strict & F\_rr\_causal\_shuffled & 21 & 0.422 & 0.364 & 0.467 & 10 \\
+R2\_strict & ds2\_strict & G\_wave\_pwave & 21 & 0.434 & 0.391 & 0.480 & 10 \\
+R2\_strict & ds2\_strict & H\_rr\_causal\_pwave & 21 & 0.473 & 0.413 & 0.547 & 10 \\
+R2\_strict & incart\_all & A\_wave & 32 & 0.427 & 0.375 & 0.471 & 10 \\
+R2\_strict & incart\_all & B\_rr8 & 32 & 0.599 & 0.483 & 0.660 & 10 \\
+R2\_strict & incart\_all & C\_rr\_causal & 32 & 0.590 & 0.475 & 0.648 & 10 \\
+R2\_strict & incart\_all & D\_ctx\_full\_rr8 & 32 & 0.616 & 0.495 & 0.677 & 10 \\
+R2\_strict & incart\_all & E\_ctx\_causal & 32 & 0.613 & 0.490 & 0.677 & 10 \\
+R2\_strict & incart\_all & F\_rr\_causal\_shuffled & 32 & 0.440 & 0.382 & 0.488 & 10 \\
+R2\_strict & incart\_all & G\_wave\_pwave & 32 & 0.478 & 0.436 & 0.511 & 10 \\
+R2\_strict & incart\_all & H\_rr\_causal\_pwave & 32 & 0.563 & 0.474 & 0.600 & 10 \\
+R2\_strict & svdb\_all & A\_wave & 78 & 0.330 & 0.300 & 0.361 & 10 \\
+R2\_strict & svdb\_all & B\_rr8 & 78 & 0.445 & 0.410 & 0.482 & 10 \\
+R2\_strict & svdb\_all & C\_rr\_causal & 78 & 0.455 & 0.417 & 0.492 & 10 \\
+R2\_strict & svdb\_all & D\_ctx\_full\_rr8 & 78 & 0.488 & 0.459 & 0.518 & 10 \\
+R2\_strict & svdb\_all & E\_ctx\_causal & 78 & 0.509 & 0.476 & 0.541 & 10 \\
+R2\_strict & svdb\_all & F\_rr\_causal\_shuffled & 78 & 0.343 & 0.312 & 0.377 & 10 \\
+R2\_strict & svdb\_all & G\_wave\_pwave & 78 & 0.369 & 0.340 & 0.400 & 10 \\
+R2\_strict & svdb\_all & H\_rr\_causal\_pwave & 78 & 0.456 & 0.426 & 0.486 & 10 \\
+R2\_strict & ds1\_strict & A\_wave & 21 & 0.336 & 0.264 & 0.406 & 5 \\
+R2\_strict & ds1\_strict & B\_rr8 & 21 & 0.422 & 0.344 & 0.498 & 5 \\
+R2\_strict & ds1\_strict & C\_rr\_causal & 21 & 0.393 & 0.317 & 0.469 & 5 \\
+R2\_strict & ds1\_strict & D\_ctx\_full\_rr8 & 21 & 0.526 & 0.456 & 0.578 & 5 \\
+R2\_strict & ds1\_strict & E\_ctx\_causal & 21 & 0.553 & 0.464 & 0.609 & 5 \\
+R2\_strict & ds1\_strict & G\_wave\_pwave & 21 & 0.380 & 0.292 & 0.472 & 5 \\
+R2\_strict & ds1\_strict & H\_rr\_causal\_pwave & 21 & 0.427 & 0.338 & 0.522 & 5 \\
+R2\_strict & cv\_oof & A\_wave & 21 & 0.390 & 0.323 & 0.458 & 3 \\
+R2\_strict & cv\_oof & B\_rr8 & 21 & 0.627 & 0.449 & 0.709 & 3 \\
+R2\_strict & cv\_oof & C\_rr\_causal & 21 & 0.585 & 0.448 & 0.652 & 3 \\
+R2\_strict & cv\_oof & D\_ctx\_full\_rr8 & 21 & 0.527 & 0.436 & 0.602 & 3 \\
+R2\_strict & cv\_oof & E\_ctx\_causal & 21 & 0.529 & 0.448 & 0.593 & 3 \\
+R1\_original & ds2 & A\_wave & 22 & 0.424 & 0.359 & 0.464 & 10 \\
+R1\_original & ds2 & B\_rr8 & 22 & 0.506 & 0.462 & 0.535 & 10 \\
+R1\_original & ds2 & C\_rr\_causal & 22 & 0.471 & 0.428 & 0.525 & 10 \\
+R1\_original & ds2 & D\_ctx\_full\_rr8 & 22 & 0.530 & 0.468 & 0.561 & 10 \\
+R1\_original & ds2 & E\_ctx\_causal & 22 & 0.531 & 0.464 & 0.584 & 10 \\
+R1\_original & ds2 & F\_rr\_causal\_shuffled & 22 & 0.441 & 0.384 & 0.474 & 10 \\
+R1\_original & ds2 & G\_wave\_pwave & 22 & 0.431 & 0.388 & 0.475 & 10 \\
+R1\_original & ds2 & H\_rr\_causal\_pwave & 22 & 0.484 & 0.433 & 0.547 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & A\_wave & 21 & 0.424 & 0.357 & 0.464 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & B\_rr8 & 21 & 0.513 & 0.470 & 0.543 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & C\_rr\_causal & 21 & 0.472 & 0.430 & 0.531 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & D\_ctx\_full\_rr8 & 21 & 0.537 & 0.478 & 0.567 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & E\_ctx\_causal & 21 & 0.530 & 0.463 & 0.591 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & F\_rr\_causal\_shuffled & 21 & 0.441 & 0.381 & 0.475 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & G\_wave\_pwave & 21 & 0.434 & 0.391 & 0.481 & 10 \\
+R1\_test\_only\_excl202 & ds2\_strict & H\_rr\_causal\_pwave & 21 & 0.484 & 0.429 & 0.553 & 10 \\
+R1\_original & incart & A\_wave & 32 & 0.428 & 0.374 & 0.475 & 10 \\
+R1\_original & incart & B\_rr8 & 32 & 0.601 & 0.484 & 0.662 & 10 \\
+R1\_original & incart & C\_rr\_causal & 32 & 0.583 & 0.471 & 0.642 & 10 \\
+R1\_original & incart & D\_ctx\_full\_rr8 & 32 & 0.643 & 0.501 & 0.704 & 10 \\
+R1\_original & incart & E\_ctx\_causal & 32 & 0.603 & 0.486 & 0.668 & 10 \\
+R1\_original & incart & F\_rr\_causal\_shuffled & 32 & 0.441 & 0.384 & 0.486 & 10 \\
+R1\_original & incart & G\_wave\_pwave & 32 & 0.472 & 0.434 & 0.506 & 10 \\
+R1\_original & incart & H\_rr\_causal\_pwave & 32 & 0.577 & 0.480 & 0.622 & 10 \\
+R1\_original & svdb & A\_wave & 78 & 0.333 & 0.304 & 0.363 & 10 \\
+R1\_original & svdb & B\_rr8 & 78 & 0.448 & 0.413 & 0.485 & 10 \\
+R1\_original & svdb & C\_rr\_causal & 78 & 0.455 & 0.415 & 0.495 & 10 \\
+R1\_original & svdb & D\_ctx\_full\_rr8 & 78 & 0.487 & 0.457 & 0.517 & 10 \\
+R1\_original & svdb & E\_ctx\_causal & 78 & 0.500 & 0.471 & 0.530 & 10 \\
+R1\_original & svdb & F\_rr\_causal\_shuffled & 78 & 0.353 & 0.321 & 0.386 & 10 \\
+R1\_original & svdb & G\_wave\_pwave & 78 & 0.368 & 0.340 & 0.399 & 10 \\
+R1\_original & svdb & H\_rr\_causal\_pwave & 78 & 0.463 & 0.433 & 0.495 & 10 \\
+R1\_original & ds1\_swap & A\_wave & 22 & 0.347 & 0.275 & 0.416 & 5 \\
+R1\_original & ds1\_swap & B\_rr8 & 22 & 0.395 & 0.330 & 0.471 & 5 \\
+R1\_original & ds1\_swap & C\_rr\_causal & 22 & 0.398 & 0.324 & 0.479 & 5 \\
+R1\_original & ds1\_swap & D\_ctx\_full\_rr8 & 22 & 0.551 & 0.474 & 0.594 & 5 \\
+R1\_original & ds1\_swap & E\_ctx\_causal & 22 & 0.550 & 0.459 & 0.588 & 5 \\
+R1\_original & ds1\_swap & G\_wave\_pwave & 22 & 0.372 & 0.285 & 0.469 & 5 \\
+R1\_original & ds1\_swap & H\_rr\_causal\_pwave & 22 & 0.402 & 0.310 & 0.500 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & A\_wave & 21 & 0.349 & 0.275 & 0.419 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & B\_rr8 & 21 & 0.395 & 0.326 & 0.471 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & C\_rr\_causal & 21 & 0.398 & 0.322 & 0.478 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & D\_ctx\_full\_rr8 & 21 & 0.552 & 0.474 & 0.598 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & E\_ctx\_causal & 21 & 0.555 & 0.467 & 0.590 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & G\_wave\_pwave & 21 & 0.366 & 0.275 & 0.462 & 5 \\
+R1\_test\_only\_excl201 & ds1\_strict & H\_rr\_causal\_pwave & 21 & 0.399 & 0.303 & 0.497 & 5 \\
+R1\_original & cv\_oof & A\_wave & 22 & 0.401 & 0.342 & 0.450 & 3 \\
+R1\_original & cv\_oof & B\_rr8 & 22 & 0.492 & 0.444 & 0.549 & 3 \\
+R1\_original & cv\_oof & C\_rr\_causal & 22 & 0.507 & 0.451 & 0.570 & 3 \\
+R1\_original & cv\_oof & D\_ctx\_full\_rr8 & 22 & 0.459 & 0.422 & 0.493 & 3 \\
+R1\_original & cv\_oof & E\_ctx\_causal & 22 & 0.487 & 0.429 & 0.539 & 3 \\
+R1\_original & cv\_oof & F\_rr\_causal\_shuffled & 22 & 0.390 & 0.325 & 0.451 & 3 \\
+R1\_original & cv\_oof & G\_wave\_pwave & 22 & 0.395 & 0.335 & 0.456 & 3 \\
+R1\_original & cv\_oof & H\_rr\_causal\_pwave & 22 & 0.446 & 0.395 & 0.513 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & A\_wave & 21 & 0.400 & 0.339 & 0.449 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & B\_rr8 & 21 & 0.499 & 0.445 & 0.563 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & C\_rr\_causal & 21 & 0.516 & 0.458 & 0.583 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & D\_ctx\_full\_rr8 & 21 & 0.458 & 0.422 & 0.498 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & E\_ctx\_causal & 21 & 0.494 & 0.436 & 0.555 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & F\_rr\_causal\_shuffled & 21 & 0.389 & 0.320 & 0.454 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & G\_wave\_pwave & 21 & 0.396 & 0.336 & 0.462 & 3 \\
+R1\_test\_only\_excl201 & cv\_oof\_strict & H\_rr\_causal\_pwave & 21 & 0.454 & 0.400 & 0.530 & 3 \\
+\hline
+\end{tabular}
+\end{table}

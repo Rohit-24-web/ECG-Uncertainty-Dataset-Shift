@@ -1,0 +1,26 @@
+{
+  "r2_version": "R2-2026.12.31",
+  "python": "3.10.12",
+  "executable": "<ECG_PROJECT_DIR>/env/bin/python",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "cpu_count": 20,
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "torch": "2.6.0+cu124",
+    "wfdb": "4.3.1",
+    "yaml": "6.0.3",
+    "matplotlib": "3.10.9"
+  },
+  "ram_total_gb": 32.55,
+  "ram_available_gb": 21.37,
+  "torch_cuda_build": "12.4",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "gpu_memory_gb": 8.21,
+  "gpu_free_gb": 7.27,
+  "amp": "enabled (CUDA autocast in R1 Trainer)",
+  "disk_free_gb_outputs": 34.6
+}

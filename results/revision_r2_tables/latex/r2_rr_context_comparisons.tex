@@ -1,0 +1,92 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{RR and context comparisons per evaluation set (Holm within set)}
+\label{tab:r2_e7}
+\begin{tabular}{lllllll}
+\hline
+protocol & eval\_set & question & difference & ci\_low & ci\_high & p\_holm \\
+\hline
+R1\_original\_corrected\_stats & CV (DS-1 out-of-fold) & causal RR vs waveform & 0.106 & 0.062 & 0.152 & 0.001 \\
+R1\_original\_corrected\_stats & CV (DS-1 out-of-fold) & non-causal RR vs causal RR & -0.015 & -0.042 & 0.012 & 0.480 \\
+R1\_original\_corrected\_stats & CV (DS-1 out-of-fold) & causal context vs causal RR & -0.020 & -0.055 & 0.016 & 0.480 \\
+R1\_original\_corrected\_stats & CV (DS-1 out-of-fold) & full context vs non-causal RR & -0.033 & -0.071 & -0.004 & 0.201 \\
+R1\_original\_corrected\_stats & CV (DS-1 out-of-fold) & full context vs causal context & -0.029 & -0.060 & 0.005 & 0.226 \\
+R1\_original\_corrected\_stats & DS-2 & causal RR vs waveform & 0.047 & 0.012 & 0.113 & 0.304 \\
+R1\_original\_corrected\_stats & DS-2 & non-causal RR vs causal RR & 0.034 & -0.005 & 0.055 & 0.304 \\
+R1\_original\_corrected\_stats & DS-2 & causal context vs causal RR & 0.060 & 0.002 & 0.096 & 0.109 \\
+R1\_original\_corrected\_stats & DS-2 & full context vs non-causal RR & 0.025 & -0.018 & 0.055 & 0.389 \\
+R1\_original\_corrected\_stats & DS-2 & full context vs causal context & -0.001 & -0.047 & 0.040 & 0.977 \\
+R1\_original\_corrected\_stats & INCART & causal RR vs waveform & 0.155 & 0.064 & 0.198 & 0.001 \\
+R1\_original\_corrected\_stats & INCART & non-causal RR vs causal RR & 0.017 & -0.001 & 0.036 & 0.129 \\
+R1\_original\_corrected\_stats & INCART & causal context vs causal RR & 0.019 & -0.008 & 0.052 & 0.197 \\
+R1\_original\_corrected\_stats & INCART & full context vs non-causal RR & 0.042 & -0.003 & 0.071 & 0.122 \\
+R1\_original\_corrected\_stats & INCART & full context vs causal context & 0.040 & 0.008 & 0.058 & 0.022 \\
+R1\_original\_corrected\_stats & SVDB & causal RR vs waveform & 0.122 & 0.100 & 0.146 & 0.001 \\
+R1\_original\_corrected\_stats & SVDB & non-causal RR vs causal RR & -0.007 & -0.015 & 0.002 & 0.122 \\
+R1\_original\_corrected\_stats & SVDB & causal context vs causal RR & 0.045 & 0.018 & 0.076 & 0.010 \\
+R1\_original\_corrected\_stats & SVDB & full context vs non-causal RR & 0.039 & 0.013 & 0.065 & 0.010 \\
+R1\_original\_corrected\_stats & SVDB & full context vs causal context & -0.013 & -0.022 & -0.004 & 0.010 \\
+R1\_original\_corrected\_stats & swap (DS-1) & causal RR vs waveform & 0.051 & 0.012 & 0.111 & 0.136 \\
+R1\_original\_corrected\_stats & swap (DS-1) & non-causal RR vs causal RR & -0.003 & -0.026 & 0.017 & 1.000 \\
+R1\_original\_corrected\_stats & swap (DS-1) & causal context vs causal RR & 0.152 & 0.049 & 0.203 & 0.003 \\
+R1\_original\_corrected\_stats & swap (DS-1) & full context vs non-causal RR & 0.155 & 0.069 & 0.211 & 0.001 \\
+R1\_original\_corrected\_stats & swap (DS-1) & full context vs causal context & 0.000 & -0.011 & 0.034 & 1.000 \\
+R2\_strict & CV (DS-1 out-of-fold) & causal RR vs waveform & 0.195 & 0.093 & 0.231 & 0.001 \\
+R2\_strict & CV (DS-1 out-of-fold) & non-causal RR vs causal RR & 0.041 & -0.024 & 0.072 & 0.517 \\
+R2\_strict & CV (DS-1 out-of-fold) & causal context vs causal RR & -0.056 & -0.099 & 0.027 & 0.357 \\
+R2\_strict & CV (DS-1 out-of-fold) & full context vs non-causal RR & -0.100 & -0.174 & 0.028 & 0.357 \\
+R2\_strict & CV (DS-1 out-of-fold) & full context vs causal context & -0.002 & -0.030 & 0.030 & 0.870 \\
+R2\_strict & DS-2 & causal RR vs waveform & 0.045 & 0.011 & 0.120 & 0.370 \\
+R2\_strict & DS-2 & non-causal RR vs causal RR & 0.044 & 0.004 & 0.062 & 0.032 \\
+R2\_strict & DS-2 & causal context vs causal RR & 0.060 & -0.008 & 0.104 & 0.242 \\
+R2\_strict & DS-2 & full context vs non-causal RR & 0.011 & -0.043 & 0.050 & 1.000 \\
+R2\_strict & DS-2 & full context vs causal context & -0.005 & -0.059 & 0.047 & 1.000 \\
+R2\_strict & INCART & causal RR vs waveform & 0.163 & 0.065 & 0.210 & 0.001 \\
+R2\_strict & INCART & non-causal RR vs causal RR & 0.009 & -0.009 & 0.025 & 0.762 \\
+R2\_strict & INCART & causal context vs causal RR & 0.022 & -0.002 & 0.051 & 0.366 \\
+R2\_strict & INCART & full context vs non-causal RR & 0.017 & -0.014 & 0.044 & 0.762 \\
+R2\_strict & INCART & full context vs causal context & 0.003 & -0.019 & 0.023 & 0.780 \\
+R2\_strict & SVDB & causal RR vs waveform & 0.125 & 0.104 & 0.148 & 0.001 \\
+R2\_strict & SVDB & non-causal RR vs causal RR & -0.010 & -0.017 & -0.002 & 0.008 \\
+R2\_strict & SVDB & causal context vs causal RR & 0.053 & 0.029 & 0.082 & 0.002 \\
+R2\_strict & SVDB & full context vs non-causal RR & 0.043 & 0.020 & 0.067 & 0.002 \\
+R2\_strict & SVDB & full context vs causal context & -0.021 & -0.032 & -0.011 & 0.001 \\
+R2\_strict & swap (DS-1) & causal RR vs waveform & 0.057 & 0.012 & 0.110 & 0.077 \\
+R2\_strict & swap (DS-1) & non-causal RR vs causal RR & 0.029 & 0.006 & 0.056 & 0.077 \\
+R2\_strict & swap (DS-1) & causal context vs causal RR & 0.160 & 0.060 & 0.226 & 0.001 \\
+R2\_strict & swap (DS-1) & full context vs non-causal RR & 0.104 & 0.038 & 0.148 & 0.002 \\
+R2\_strict & swap (DS-1) & full context vs causal context & -0.027 & -0.055 & 0.009 & 0.116 \\
+R2\_nested\_cv & nested CV (DS-1 out-of-fold) & causal RR vs waveform & 0.182 & 0.080 & 0.225 & 0.001 \\
+R2\_nested\_cv & nested CV (DS-1 out-of-fold) & non-causal RR vs causal RR & -0.043 & -0.091 & 0.038 & 0.870 \\
+R2\_nested\_cv & nested CV (DS-1 out-of-fold) & causal context vs causal RR & -0.045 & -0.103 & 0.058 & 0.917 \\
+R2\_nested\_cv & nested CV (DS-1 out-of-fold) & full context vs non-causal RR & 0.008 & -0.054 & 0.070 & 1.000 \\
+R2\_nested\_cv & nested CV (DS-1 out-of-fold) & full context vs causal context & 0.009 & -0.025 & 0.039 & 1.000 \\
+R1\_tables\_as\_published (R1 statistics) & CV (DS-1 out-of-fold) & causal RR vs waveform & 0.106 & 0.059 & 0.151 & 0.004 \\
+R1\_tables\_as\_published (R1 statistics) & CV (DS-1 out-of-fold) & non-causal RR vs causal RR & -0.015 & -0.041 & 0.013 & 0.570 \\
+R1\_tables\_as\_published (R1 statistics) & CV (DS-1 out-of-fold) & causal context vs causal RR & -0.020 & -0.054 & 0.017 & 0.570 \\
+R1\_tables\_as\_published (R1 statistics) & CV (DS-1 out-of-fold) & full context vs non-causal RR & -0.033 & -0.074 & -0.003 & 0.120 \\
+R1\_tables\_as\_published (R1 statistics) & CV (DS-1 out-of-fold) & full context vs causal context & -0.029 & -0.061 & 0.005 & 0.360 \\
+R1\_tables\_as\_published (R1 statistics) & DS-2 & causal RR vs waveform & 0.047 & 0.014 & 0.116 & 0.024 \\
+R1\_tables\_as\_published (R1 statistics) & DS-2 & non-causal RR vs causal RR & 0.034 & -0.006 & 0.054 & 0.785 \\
+R1\_tables\_as\_published (R1 statistics) & DS-2 & causal context vs causal RR & 0.060 & 0.000 & 0.097 & 0.282 \\
+R1\_tables\_as\_published (R1 statistics) & DS-2 & full context vs non-causal RR & 0.025 & -0.018 & 0.055 & 1.000 \\
+R1\_tables\_as\_published (R1 statistics) & DS-2 & full context vs causal context & -0.001 & -0.047 & 0.038 & 1.000 \\
+R1\_tables\_as\_published (R1 statistics) & INCART & causal RR vs waveform & 0.155 & 0.087 & 0.190 & 0.004 \\
+R1\_tables\_as\_published (R1 statistics) & INCART & non-causal RR vs causal RR & 0.017 & 0.000 & 0.036 & 0.147 \\
+R1\_tables\_as\_published (R1 statistics) & INCART & causal context vs causal RR & 0.019 & -0.004 & 0.045 & 0.236 \\
+R1\_tables\_as\_published (R1 statistics) & INCART & full context vs non-causal RR & 0.042 & 0.010 & 0.068 & 0.044 \\
+R1\_tables\_as\_published (R1 statistics) & INCART & full context vs causal context & 0.040 & 0.016 & 0.059 & 0.006 \\
+R1\_tables\_as\_published (R1 statistics) & SVDB & causal RR vs waveform & 0.122 & 0.099 & 0.145 & 0.004 \\
+R1\_tables\_as\_published (R1 statistics) & SVDB & non-causal RR vs causal RR & -0.007 & -0.016 & 0.001 & 0.228 \\
+R1\_tables\_as\_published (R1 statistics) & SVDB & causal context vs causal RR & 0.045 & 0.018 & 0.075 & 0.004 \\
+R1\_tables\_as\_published (R1 statistics) & SVDB & full context vs non-causal RR & 0.039 & 0.014 & 0.065 & 0.004 \\
+R1\_tables\_as\_published (R1 statistics) & SVDB & full context vs causal context & -0.013 & -0.023 & -0.004 & 0.021 \\
+R1\_tables\_as\_published (R1 statistics) & swap (DS-1) & causal RR vs waveform & 0.051 & 0.012 & 0.107 & 0.030 \\
+R1\_tables\_as\_published (R1 statistics) & swap (DS-1) & non-causal RR vs causal RR & -0.003 & -0.025 & 0.017 & 1.000 \\
+R1\_tables\_as\_published (R1 statistics) & swap (DS-1) & causal context vs causal RR & 0.152 & 0.054 & 0.200 & 0.006 \\
+R1\_tables\_as\_published (R1 statistics) & swap (DS-1) & full context vs non-causal RR & 0.155 & 0.070 & 0.205 & 0.004 \\
+R1\_tables\_as\_published (R1 statistics) & swap (DS-1) & full context vs causal context & 0.000 & -0.012 & 0.033 & 1.000 \\
+\hline
+\end{tabular}
+\end{table}

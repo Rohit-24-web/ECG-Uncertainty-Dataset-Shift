@@ -1,0 +1,13 @@
+# Revision R2 Python requirements.
+# PyTorch is intentionally NOT pinned here so you can install the CPU or CUDA build
+# appropriate for your machine (tested with torch==2.6.0+cu124 on Linux CUDA 12.4).
+# install_r2.sh checks these packages and, only with --install-missing, installs what
+# is absent while preserving your existing PyTorch version.
+numpy>=1.23
+scipy>=1.9
+pandas>=1.5
+scikit-learn>=1.1
+pyyaml>=6.0
+wfdb>=4.0
+matplotlib>=3.6
+pytest>=7.0

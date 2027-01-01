@@ -1,0 +1,201 @@
+{
+  "summary": {
+    "n_checks": 24,
+    "n_failed": 0,
+    "failed": []
+  },
+  "checks": [
+    {
+      "name": "corrected splits patient- and record-disjoint",
+      "passed": true,
+      "n_checked": 31,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "no evaluation record/patient used in training or validation",
+      "passed": true,
+      "n_checked": 910,
+      "n_failures": 0,
+      "failures": [],
+      "note": "familiar_* evaluation sets share patients by design (separate segments, E4)"
+    },
+    {
+      "name": "scalers fitted on training records only",
+      "passed": true,
+      "n_checked": 910,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "no stale checkpoints (training-code version and R1 snapshot hash)",
+      "passed": true,
+      "n_checked": 910,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "unique beat ids per prediction file",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "probabilities [n, 4] sum to 1 per beat",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "no NaN/inf in logits, probabilities, MC entropy",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "class order N,S,V,F recorded",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "Q beats excluded from the 4-class task",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "same beat id -> same true label across all runs",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "patient, record, database and beat position traceable",
+      "passed": true,
+      "n_checked": 595,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "detector scores finite",
+      "passed": true,
+      "n_checked": 40,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "intervals finite and ordered (no averaged endpoints anywhere in R2)",
+      "passed": true,
+      "n_checked": 1669,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "seed counts match the protocol",
+      "passed": true,
+      "n_checked": 0,
+      "n_failures": 0,
+      "failures": [],
+      "note": "R1 rows reflect the R1 files present; a shortfall means missing R1 files"
+    },
+    {
+      "name": "paired comparisons used identical beats/patients",
+      "passed": true,
+      "n_checked": 0,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "nested CV: no outer-test patient in any inner trial",
+      "passed": true,
+      "n_checked": 625,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "annotated extraction reproduces the manuscript beat counts",
+      "passed": true,
+      "n_checked": 3,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "calibration leakage",
+      "passed": true,
+      "n_checked": 0,
+      "n_failures": 0,
+      "failures": [],
+      "note": "R2 fits no calibration model; ECE is computed on raw test probabilities"
+    },
+    {
+      "name": "one-to-one matching: matched <= min(annotated, detected)",
+      "passed": true,
+      "n_checked": 201,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "softmax/log_softmax calls name their axis (no scipy whole-array softmax)",
+      "passed": true,
+      "n_checked": 11,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "required output files exist",
+      "passed": true,
+      "n_checked": 27,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "required output tables non-empty",
+      "passed": true,
+      "n_checked": 27,
+      "n_failures": 0,
+      "failures": [],
+      "note": "an empty table means the experiment did not produce rows (see status)"
+    },
+    {
+      "name": "no failed, partial or interrupted experiments",
+      "passed": true,
+      "n_checked": 11,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    },
+    {
+      "name": "figures drawn from the current tables",
+      "passed": true,
+      "n_checked": 0,
+      "n_failures": 0,
+      "failures": [],
+      "note": ""
+    }
+  ]
+}

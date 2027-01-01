@@ -1,0 +1,22 @@
+{
+  "fig_r2_e1_strict_vs_original": {
+    "table": "r2_mitbih_sensitivity_summary.csv",
+    "sha256": "d9e7d5e223b8e0b253ebab7ab0db27ddcd0c3fa2b79a266684cb6d47085853f8"
+  },
+  "fig_r2_e2_incart_aggregation": {
+    "table": "r2_incart_aggregation_paired.csv",
+    "sha256": "0c78d60dda53723776cd43db62d4502d951796dbe77ecc4004e6a7e4eb99a58f"
+  },
+  "fig_r2_e6_shift_ladder": {
+    "table": "r2_shift_ladder_summary.csv",
+    "sha256": "68fef9713378630537f68318bf00abe88a147e8fbac36edafe7746d50345fc4a"
+  },
+  "fig_r2_e7_significant_improvements": {
+    "table": "r2_significant_improvements.csv",
+    "sha256": "5e245b9223b33eb9b71f016c2cc508fbb0ef408170689857297d253677d0ddff"
+  },
+  "fig_r2_e8_peak_matching": {
+    "table": "r2_peak_matching_coverage.csv",
+    "sha256": "e09a42ab6c15e27fde8aa3e9e28e829a8884d33d7ca89e7708f24d4a36438b32"
+  }
+}

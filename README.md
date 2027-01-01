@@ -1,94 +1,106 @@
 # What Do Uncertainty Scores Detect Under ECG Dataset Shift? A Confound-Aware Benchmark of Uncertainty and Feature-Space Detectors
 
-**Manuscript Status:** Under major revision (Manuscript ID: `make-4730214`, *Machine Learning and Knowledge Extraction*, MDPI; not yet accepted or published)  
+**Manuscript Status:** Under major revision (Manuscript ID: `make-4730214`, *Machine Learning and Knowledge Extraction*, MDPI; **not yet accepted or published**)  
 **Authors:** Rohit P, Rithikkaa S. J., Amirthalakshmi T. M., Rahul S. G.  
 **Affiliation:** Department of Electronics and Communication Engineering, Amrita School of Engineering, Amrita Vishwa Vidyapeetham, Chennai, India  
-**Experimental Data & Predictions (Figshare):** https://doi.org/10.6084/m9.figshare.35364391 *(Figshare dataset `35364391`; synchronized with release `v1.0.3`)*
+**Current Release:** `v2.0.0` (Revision R2, frozen protocol `R2-2026.12.31`)  
+**Previous Release (Preserved):** [`v1.0.3`](https://github.com/Rohit-24-web/ECG-Uncertainty-Dataset-Shift/releases/tag/v1.0.3) (Revision R1)  
+**Companion Figshare Dataset:** https://doi.org/10.6084/m9.figshare.35364391 *(Figshare item `35364391`; historical R1 preserved at [`.v1`](https://doi.org/10.6084/m9.figshare.35364391.v1))*
 
 ---
 
-## 1. Research Objective & Scientific Motivation
+## R1 Historical vs. R2 Corrected Results
 
-Deep neural networks trained on ECG beats report >98% accuracy within standard splits, yet fail silently or degrade sharply on unseen patients and external hospitals. Predictive uncertainty (MC dropout, deep ensembles, Laplace approximations) and feature-space distances (Mahalanobis, kNN, GDA density) are widely expected to flag out-of-distribution inputs, but prior ECG evaluations rarely control for **three nuisance confounders** of cohort-level detection AUROC:
-1. **Class composition differences** across databases (minority S, V, F beats carry systematically higher uncertainty than N beats).
-2. **Preprocessing mismatches** between pre-segmented benchmarks (Kaggle MIT-BIH mirror) and custom pipelines applied to external databases.
-3. **Same-patient train/test overlap**, which makes the reference test set unusually familiar to the model.
+This repository preserves **both** Revision R1 (`v1.0.3`) and Revision R2 (`v2.0.0`) side by side so that every historical result remains traceable and every correction is transparent:
 
-This codebase implements a confound-aware benchmark across four ECG databases, evaluates 11 shift scores plus SNGP, isolates preprocessing vs. patient vs. database shift via a one-factor ablation ("shift ladder"), diagnoses per-record S-beat errors, and evaluates causal vs. non-causal RR-interval and temporal-context models under a frozen revision protocol (`R1-2026.12.03`).
+| Aspect | Historical Revision R1 (`v1.0.3`, superseded where noted) | Corrected Revision R2 (`v2.0.0`, **current**) |
+|---|---|---|
+| **Location in repo** | `src/`, `experiments/`, `revision_r1/`, `results/round1_to_4_tables/`, `results/revision_r1_tables/` | `revision_r2/`, `results/revision_r2_tables/`, `results/revision_r2_figures/` |
+| **MIT-BIH records `201`/`202`** | `201` in DS-1 validation, `202` in DS-2 test (same subject) | **Strict protocol (`R2-E1`):** both `201` and `202` excluded everywhere |
+| **INCART aggregation split** | Record-level `37/3/35` (shared `16/22` test patients; **superseded**) | **Patient-disjoint (`R2-E2`):** `39/6/30` records (`16/3/13` patients; **zero overlap**) |
+| **Context model validation** | Fixed hyperparameters from earlier DS-1 CV | **Nested 5×3 patient-grouped CV (`R2-E3`, labeled `EXPLORATORY`)** |
+| **Patient-shift control** | DS-2 halves comparison | **Dedicated familiar-vs-unseen (`R2-E4`)**; DS-2 halves renamed held-out cohort heterogeneity |
+| **Bootstrap statistics** | Record-level; 2,000/1,000 reps; Table 15 averaged CI endpoints | **Patient-cluster bootstrap (`R2-E5`)**, 5,000 reps, exact replicate means (never averaged endpoints), Hall–Wilson null-shift + Holm |
+| **R-peak matching** | Non-one-to-one in places; no canonical beat IDs | **One-to-one matching (`R2-E8`)**, 150 ms tolerance, canonical beat IDs, common matched beats |
+| **Integrity status** | R1 checks | **All 11 R2 experiments `VALIDATED`**, **24/24 integrity checks**, **31/31 disjointness checks** |
 
-## 2. Key Contributions
+---
 
-- **Confound-aware shift-detection benchmark:** Evaluates 11 scores from 4 families (softmax outputs, MC dropout, deep ensembles + last-layer Laplace, Mahalanobis/kNN/GDA feature-space detectors) plus SNGP across PTB-XL, INCART, and SVDB alongside class-composition, same-patients preprocessing, familiarity, and unseen-patient controls, plus a one-factor preprocessing shift ladder (`E6`).
-- **Record-split beat classification with causal RR features (`E1`–`E5`):** Compares causal (past-only) and non-causal RR features, neighbouring-beat context, and a P-wave-inclusive window across 5 record sets (DS-1 5-fold CV, DS-1→DS-2, swapped DS-2→DS-1, INCART, SVDB) and DS-1+INCART dataset aggregation.
-- **Per-record error diagnosis (Round 4):** Traces 81.2% of missed S beats in DS-2 to Record 232 (where 77.6% S-beat prevalence breaks record-level RR normalization) and 93.3% of F beats to Record 213.
-- **Selective classification & error detection:** Shows that uncertainty scores still rank misclassified beats above correct beats on INCART and SVDB (`error-detection AUROC` up to `0.94`).
+## Key Verified Revision R2 Findings
 
-## 3. Supported Datasets & Access
+All numbers below come directly from `results/revision_r2_tables/` (5,000 patient-cluster bootstrap replicates, seed `20261231`):
 
-No raw ECG waveforms or third-party dataset files are redistributed here. See [DATASET_SOURCES.md](DATASET_SOURCES.md) for official URLs, download instructions, and verified licences:
-- **MIT-BIH Arrhythmia Database (`mitdb`):** PhysioNet (`ODC-By v1.0`) — DS-1/DS-2, DS-1 5-fold CV, swapped DS-2→DS-1, and same-patients preprocessing control. *(Note: records 201 and 202 belong to the same individual across DS-1 and DS-2, as in all standard De Chazal splits.)*
-- **St Petersburg INCART (`incartdb`):** PhysioNet (`ODC-By v1.0`) — 75 records from 32 patients (capped at 1,500 beats/record).
-- **MIT-BIH Supraventricular (`svdb`):** PhysioNet (`ODC-By v1.0`) — 78 records (capped at 1,500 beats/record).
-- **PTB-XL (`ptb-xl`):** PhysioNet (`CC BY 4.0`) — 1,859 records / 9,295 unlabelled Lead II beats for shift detection + 931 normal-sinus-rhythm records for the normal-beats-only contrast.
-- **Kaggle MIT-BIH Heartbeat Mirror (`shayanfazeli/heartbeat`):** Kaggle (`Unknown` licence; derived from PhysioNet MIT-BIH/PTB) — same-patient 5-class benchmark.
+- **Strict MIT-BIH DS-2 macro-F1 (`R2-E1`, 10 seeds, `201`/`202` excluded):**
+  - Waveform (`A_wave`): `0.423 [0.359, 0.463]`
+  - Non-causal RR (`B_rr8`): `0.513 [0.467, 0.544]`
+  - Causal RR (`C_rr_causal`): `0.469 [0.426, 0.531]`
+  - Full context (`D_ctx_full_rr8`): `0.523 [0.457, 0.559]`
+  - Causal context (`E_ctx_causal`): `0.529 [0.458, 0.594]`
+- **Patient-disjoint INCART aggregation (`R2-E2`, 39/6/30 records, 0 patient overlap):**
+  - `C_rr_causal` DS-1+INCART − DS-1 only: `incart_test` `+0.017 [-0.021, 0.055]` (Holm `p = 0.417`), `ds2_strict` `+0.011 [-0.017, 0.046]` (Holm `p = 0.480`), `svdb_all` `-0.041 [-0.067, -0.016]` (Holm `p = 0.002`).
+  - `E_ctx_causal` DS-1+INCART − DS-1 only: `incart_test` `+0.016 [-0.013, 0.036]` (Holm `p = 0.417`), `ds2_strict` `+0.053 [-0.004, 0.084]` (Holm `p = 0.103`), `svdb_all` `+0.025 [-0.001, 0.050]` (Holm `p = 0.052`).
+- **Nested 5×3 CV (`R2-E3`, `EXPLORATORY`, pooled out-of-fold macro-F1):**
+  - `A_wave`: `0.384 [0.311, 0.466]` | `B_rr8`: `0.523 [0.420, 0.622]` | `C_rr_causal`: `0.566 [0.439, 0.635]` | `D_ctx_full_rr8`: `0.530 [0.459, 0.598]` | `E_ctx_causal`: `0.521 [0.458, 0.582]`
+- **Familiar vs. unseen patients (`R2-E4`, unmatched kNN AUROC):**
+  - `A_wave` split A: `0.746 [0.660, 0.823]` | `A_wave` split B: `0.711 [0.601, 0.808]`
+  - `C_rr_causal` split A: `0.730 [0.634, 0.814]` | `C_rr_causal` split B: `0.749 [0.655, 0.834]`
+- **One-to-one R-peak matching (`R2-E8`, common matched beats; separate from end-to-end detection):**
+  - Strict DS-2: `46,587` beats (MIT-BIH sensitivity `0.9701`, PPV `0.9963`)
+  - INCART: `108,735` beats (sensitivity `0.9644`, PPV `0.9928`)
+  - SVDB: `116,353` beats (sensitivity `0.9941`, PPV `0.9944`)
 
-## 4. Methodology Summary
+Full report: [`results/revision_r2_tables/r2_final_results_report.md`](results/revision_r2_tables/r2_final_results_report.md).
 
-Full mathematical and implementation details are in [METHODS_DETAILS.md](METHODS_DETAILS.md):
-- **Preprocessing:** 4th-order zero-phase Butterworth filter (`0.5–40 Hz`), polyphase resampling to `125 Hz`, `1.2 × record median RR` R-start window zero-padded to `187` samples, per-beat min–max scaling to `[0, 1]`. (Revision arms `G`/`H` also test a `R - 0.5 s` to `R + 1.0 s` P-wave window.)
-- **Models:** Classical baselines (Linear SVM, Logistic Regression, Decision Tree, Random Forest, MLP on 27 features), `PlainCNN1D`, `ResNet1D`, `BiLSTM`, `ECGNet`, re-implemented `Kachuee2018` and `Acharya2017`, `SNGP-ResNet1D`, and `RR` / `context` variants.
-- **RR features:** Non-causal 8-feature `rr8` (uses `RR_post` and whole-record `RR_avg`) vs. causal 6-feature `rr_causal` (past beats only, 300-beat running median `RR_base`, `0` added RR-feature latency) vs. shuffled-RR null control.
-- **Context features (Exploratory Round 4 vs. Frozen Revision R1):**
-  - *Round 4 (exploratory on DS-2):* `[x_{i-1}, x_i, x_{i+1}, x̄_i]` + `rr8` (`ctx`), `nbr`, and `tmpl` arms, designed after Round 4 Part A per-record DS-2 error analysis (confirmed by workstation timestamps: Part A `20:33`, Part B `21:36`).
-  - *Revision R1 (frozen protocol `R1-2026.12.03`):* Evaluates both `D_ctx_full_rr8` (non-causal) and `E_ctx_causal` (`[x_{i-2}, x_{i-1}, x_i, x̄_i]` + `rr_causal`) on independent patient sets (`E1`–`E5`).
-- **Uncertainty & Shift Detectors:** MSP, softmax entropy, energy, MC dropout (20 passes), 5-seed deep ensembles, last-layer Laplace (100 MC weight samples), Mahalanobis, kNN (`k=50`), GDA density, and SNGP.
-- **Statistics:** Two-level record-level cluster bootstrap (`2,000` resamples for classification, `1,000` for detection AUROC), Holm–Bonferroni family correction, plus seed-paired `t` / exact Wilcoxon tests.
+---
 
-## 5. Experimental Protocols (`E1`–`E9` & Prior Rounds)
+## Repository Structure
 
-- **Original / Round 2 / Round 3:** Same-patient classification, HPO, ECGNet ablation, calibration/rejection, 11-detector benchmark, confound controls, and `rr8` DS-1→DS-2 evaluation.
-- **Round 4 (Exploratory Context & Per-Record Diagnosis):** Part A error decomposition (`Record 232`, `Record 213`, false-S analysis) and Part B context/neighbour/template evaluation on DS-2, INCART, and SVDB.
-- **Revision R1 Frozen Protocol (`E1`–`E9`):**
-  - `E1`: DS-1 5-fold record-level CV (selects `C_rr_causal` at `0.5071` before DS-2 evaluation).
-  - `E2`: DS-1→DS-2 (10 seeds), INCART, SVDB + Pan–Tompkins detector cross-checks.
-  - `E3`: Swapped DS-2→DS-1 evaluation (5 seeds).
-  - `E4`: Consistent Pan–Tompkins detector-peaked train/test on MIT-BIH, INCART, SVDB.
-  - `E5`: Dataset aggregation (`DS-1 + 37 INCART records` vs. `DS-1` alone).
-  - `E6`: Harmonised one-factor preprocessing ablation & shift ladder.
-  - `E7`: 10-seed extensions of tuning and DS-1→DS-2 waveform comparisons.
-  - `E8`: Record-level bootstrap CIs and paired tests on saved DS-2 predictions.
-  - `E9`: Provenance timestamp audit.
+```
+revision_r2/                      # Isolated Revision R2 implementation (v2.0.0)
+  run_r2.py                       # Main CLI runner (audit/smoke_test/required/extended/full/resume/verify/package)
+  ecg_revision_r2_master.ipynb    # Master notebook (copy in notebooks/)
+  configs/r2_config.yaml          # Configurable, env-overridable paths & protocol settings
+  src/ecg_r2/                     # Core library (patients, splits, matching, beats, features, bootstrap, metrics, detectors, training, integrity)
+  experiments/                    # p_protocol, e0_preflight, e1..e9
+  r1_snapshot/                    # Hash-verified read-only snapshot of 46 R1 source files
+  scripts/                        # Portable shell helpers (opt-in libexpat workaround)
+  tests/                          # Pytest suite + real R1 split/table fixtures
+results/
+  revision_r2_tables/             # Sanitized R2 summary CSV/JSON/MD & LaTeX tables
+  revision_r2_figures/            # R2 PDF + PNG figures + figure_sources.json
+  revision_r1_tables/             # Historical R1 tables (preserved)
+  round1_to_4_tables/             # Historical Rounds 1–4 tables (preserved)
+src/, experiments/, revision_r1/, configs/, tests/   # Historical R1 codebase (preserved)
+```
 
-## 6. Repository Layout & Results
+Large `.npz` and `.csv.gz` prediction archives are **not** stored on GitHub; they are hosted on Figshare (`https://doi.org/10.6084/m9.figshare.35364391`).
 
-- `src/` — Data loaders, preprocessing, architectures, uncertainty/shift detectors, evaluation, statistics, visualization.
-- `experiments/` — Original, Round 2, Round 3, Round 4, and coverage scripts.
-- `revision_r1/` — Frozen-protocol Revision R1 pipeline (`run_r1.py`, etc.).
-- `configs/` — `config.yaml`, `PROTOCOL.json`, `selection.json`, `hyperparameters.json`, split definitions, and `environment.json`.
-- `tests/` — Synthetic sanity check (`tests/sanity_check.py`) and validation tests.
-- `results/` — Verified summary CSV tables (`round1_to_4_tables/` and `revision_r1_tables/`). See [RESULTS_INDEX.csv](RESULTS_INDEX.csv) to map every manuscript table and figure to its source CSV/JSON.
-- `ecg_master_notebook.ipynb`, `build_notebook.py`, `run_round4_partA.py`, `run_round4_partB.py`, shell scripts.
+---
 
-## 7. Prediction-File Availability
+## Scientific Disclosures & Limitations
 
-The release includes the complete set of 750 indexed Revision R1 prediction files and the available Round 4 beat-level prediction outputs. For the E7 random-seed extension experiments, aggregate results, per-run result files and supporting implementation are provided. The additional 50 individual E7 prediction arrays are not included in this release.
+1. The strict R2 protocol excluded MIT-BIH records `201` and `202` everywhere.
+2. The original R1 INCART dataset aggregation used a record-level partition containing patient overlap (`16/22` test patients shared).
+3. The corrected R2 INCART evaluation uses patient-disjoint partitions (`39/6/30` records, `16/3/13` patients, zero overlap).
+4. Some fixed base hyperparameters originated from prior development involving record `201` in DS-1 validation.
+5. Nested 5×3 CV (`R2-E3`) independently re-tuned the tested hyperparameters with `201`/`202` excluded.
+6. Context-model findings remain `EXPLORATORY` because the original architecture was motivated by earlier DS-2 error analysis.
+7. Patient-level cluster resampling is used where patient identifiers are available (`mitdb`, `incartdb`).
+8. SVDB and the executed PTB-XL packaging use record-level grouping (`grouping_unit = record`) where verified patient IDs were unavailable.
+9. Matched-beat classification is reported separately from end-to-end R-peak detection performance.
+10. Non-significant differences do **not** establish equivalence or non-inferiority.
+11. Historical multi-architecture benchmark tables were not all retrained under strict R2 partitions.
+12. This research has **not** undergone clinical validation and must **not** be represented as a deployable diagnostic system.
 
-Large `.npz` and `.csv.gz` prediction archives (`~1.27 GiB`) are hosted on Figshare (https://doi.org/10.6084/m9.figshare.35364391) rather than GitHub. Solely to accommodate network upload limits (`300s` per-part server timeout), the 750 Revision R1 `.npz` files are distributed on Figshare as 52 logical sub-archives (`ecg_predictions_r1_*.zip`, `10.6–29.6 MiB` each); every individual `.npz` array is byte-identical and can be restored and SHA-256 verified using `reconstruct_predictions.py` and `PREDICTION_ARCHIVE_INDEX.csv` (see `PREDICTION_ARCHIVE_RECONSTRUCTION.md`).
+---
 
-## 8. Installation & Reproducibility
+## Quick Start & Reproducibility
 
-See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for Python environment setup, synthetic verification (`python tests/sanity_check.py`), inspecting pre-computed results without retraining, and full reproduction commands.
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for dataset download instructions, environment configuration, preflight checks, required/extended execution, resume, statistics-only reproduction, and Figshare reconstruction. See [DATASET_SOURCES.md](DATASET_SOURCES.md) for upstream dataset licenses.
 
-## 9. Known Limitations
+## Citation & Licences
 
-- **Record vs. patient level:** MIT-BIH records 201/202 share a patient across DS-1 and DS-2; INCART has 75 records from 32 patients, so record-level intervals are narrower than true patient-level intervals, and `E5` held-out INCART records are not strictly patient-independent.
-- **Pipeline causality:** `rr_causal` and `E_ctx_causal` use past beats only, but the default `1.2 × record median RR` beat window uses the full record median unless replaced by a running median in an online system.
-- **Context model evidence:** Context improved macro-F1 in `E3` (DS-2→DS-1) and on SVDB, but did **not** improve over `C_rr_causal` in DS-1 CV (`-0.020`, Holm `p = 0.57`) or significantly at the record level on DS-2 (`+0.025`, Holm `p = 1.0`).
-- **PTB-XL labels:** PTB-XL lacks beat-level ground-truth labels; predicted beat compositions are model outputs, not verified ground truth.
-- **Clinical readiness:** All findings rest on historical public databases with few minority-class patients; **no part of this work is clinically validated or ready for clinical deployment.**
-
-## 10. Citation & Licence
-
-See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE).
-- **Source code:** MIT License (author-owned implementation).
-- **Summary tables & documentation:** CC BY 4.0 (author-owned derived outputs), subject to third-party dataset attribution and terms in [DATASET_SOURCES.md](DATASET_SOURCES.md).
+See [CITATION.cff](CITATION.cff), [CHANGELOG.md](CHANGELOG.md), and [RELEASE_NOTES_v2.0.0.md](RELEASE_NOTES_v2.0.0.md).
+- **Author-owned source code:** MIT License ([LICENSE](LICENSE)).
+- **Author-owned results, tables, figures & documentation:** CC BY 4.0 ([LICENSE_RESULTS_CC_BY_4.0.txt](LICENSE_RESULTS_CC_BY_4.0.txt)).
+- **Third-party ECG datasets:** Governed by their respective upstream licenses ([DATASET_SOURCES.md](DATASET_SOURCES.md)); no raw ECG waveforms are redistributed.

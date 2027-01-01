@@ -1,0 +1,17 @@
+{
+  "estimate": {},
+  "actual_minutes": {
+    "R2-E0 preflight": 0.16,
+    "R2-P protocol/splits": 0.01,
+    "R2-E9 integrity": 0.47,
+    "R2-E1 strict MIT-BIH": 24.62,
+    "R2-E2 INCART aggregation": 12.23,
+    "R2-E8 R-peak": 24.43,
+    "R2-E6 shift ladder": 37.96,
+    "R2-E7 RR/context": 0.38,
+    "R2-E5 statistics": 0.88,
+    "R2-E3 nested CV": 188.47,
+    "R2-E4 familiar vs unseen": 5.94
+  },
+  "generated": "2026-12-31 20:23:19"
+}

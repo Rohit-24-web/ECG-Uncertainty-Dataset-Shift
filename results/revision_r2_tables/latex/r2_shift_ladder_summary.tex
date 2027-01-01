@@ -1,0 +1,380 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Corrected shift ladder (seed-mean AUROC, patient-cluster 95\% CI)}
+\label{tab:r2_e6}
+\begin{tabular}{llllllll}
+\hline
+category & comparison & model\_set & arm & detector & auroc & ci\_low & ci\_high \\
+\hline
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & msp & 0.514 & 0.506 & 0.526 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & softmax\_entropy & 0.514 & 0.505 & 0.526 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & energy & 0.514 & 0.504 & 0.526 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & mc\_entropy & 0.514 & 0.505 & 0.525 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & mc\_mutual\_info & 0.512 & 0.504 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & mahalanobis & 0.519 & 0.509 & 0.532 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & knn & 0.510 & 0.502 & 0.520 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & A\_wave & gda\_density & 0.518 & 0.509 & 0.529 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & msp & 0.469 & 0.441 & 0.489 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & softmax\_entropy & 0.470 & 0.442 & 0.490 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & energy & 0.470 & 0.436 & 0.495 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & mc\_entropy & 0.471 & 0.443 & 0.491 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & mc\_mutual\_info & 0.475 & 0.447 & 0.494 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & mahalanobis & 0.487 & 0.468 & 0.504 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & knn & 0.486 & 0.462 & 0.508 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & A\_wave & gda\_density & 0.489 & 0.471 & 0.506 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & msp & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & softmax\_entropy & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & energy & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & mc\_entropy & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & mc\_mutual\_info & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & mahalanobis & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & knn & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & A\_wave & gda\_density & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & msp & 0.018 & 0.012 & 0.025 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & softmax\_entropy & 0.018 & 0.012 & 0.024 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & energy & 0.000 & 0.000 & 0.000 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & mc\_entropy & 0.103 & 0.090 & 0.116 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & mc\_mutual\_info & 0.147 & 0.134 & 0.159 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & mahalanobis & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & knn & 0.997 & 0.995 & 0.999 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & A\_wave & gda\_density & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & msp & 0.639 & 0.579 & 0.701 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & softmax\_entropy & 0.637 & 0.578 & 0.699 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & energy & 0.630 & 0.577 & 0.684 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & mc\_entropy & 0.644 & 0.586 & 0.706 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & mc\_mutual\_info & 0.684 & 0.623 & 0.745 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & mahalanobis & 0.821 & 0.732 & 0.890 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & knn & 0.731 & 0.680 & 0.782 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & A\_wave & gda\_density & 0.820 & 0.725 & 0.892 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & msp & 0.494 & 0.482 & 0.505 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & softmax\_entropy & 0.494 & 0.482 & 0.505 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & energy & 0.495 & 0.485 & 0.504 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & mc\_entropy & 0.495 & 0.482 & 0.505 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & mc\_mutual\_info & 0.497 & 0.483 & 0.511 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & mahalanobis & 0.502 & 0.491 & 0.515 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & knn & 0.497 & 0.487 & 0.508 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & A\_wave & gda\_density & 0.503 & 0.490 & 0.520 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & msp & 0.492 & 0.348 & 0.639 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & softmax\_entropy & 0.488 & 0.344 & 0.635 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & energy & 0.453 & 0.315 & 0.596 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & mc\_entropy & 0.489 & 0.344 & 0.637 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & mc\_mutual\_info & 0.503 & 0.354 & 0.647 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & mahalanobis & 0.506 & 0.330 & 0.677 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & knn & 0.471 & 0.327 & 0.612 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & A\_wave & gda\_density & 0.521 & 0.343 & 0.692 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & msp & 0.499 & 0.416 & 0.580 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & softmax\_entropy & 0.498 & 0.414 & 0.579 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & energy & 0.474 & 0.395 & 0.553 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & mc\_entropy & 0.498 & 0.414 & 0.579 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & mc\_mutual\_info & 0.496 & 0.411 & 0.576 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & mahalanobis & 0.576 & 0.464 & 0.682 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & knn & 0.536 & 0.447 & 0.621 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & A\_wave & gda\_density & 0.556 & 0.447 & 0.663 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & msp & 0.574 & 0.494 & 0.650 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & softmax\_entropy & 0.575 & 0.495 & 0.652 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & energy & 0.558 & 0.477 & 0.635 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & mc\_entropy & 0.574 & 0.493 & 0.651 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & mc\_mutual\_info & 0.561 & 0.478 & 0.639 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & mahalanobis & 0.701 & 0.606 & 0.787 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & knn & 0.666 & 0.592 & 0.734 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & A\_wave & gda\_density & 0.687 & 0.590 & 0.772 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & msp & 0.390 & 0.329 & 0.454 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & softmax\_entropy & 0.388 & 0.326 & 0.454 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & energy & 0.373 & 0.312 & 0.439 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & mc\_entropy & 0.390 & 0.327 & 0.457 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & mc\_mutual\_info & 0.399 & 0.335 & 0.467 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & mahalanobis & 0.521 & 0.429 & 0.606 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & knn & 0.443 & 0.373 & 0.517 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R1\_original & A\_wave & gda\_density & 0.509 & 0.413 & 0.601 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & msp & 0.518 & 0.507 & 0.530 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & softmax\_entropy & 0.518 & 0.507 & 0.531 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & energy & 0.520 & 0.508 & 0.534 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & mc\_entropy & 0.518 & 0.507 & 0.531 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & mc\_mutual\_info & 0.513 & 0.503 & 0.524 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & mahalanobis & 0.522 & 0.510 & 0.536 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & knn & 0.516 & 0.506 & 0.527 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & A\_wave & gda\_density & 0.520 & 0.510 & 0.532 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & msp & 0.466 & 0.432 & 0.491 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & softmax\_entropy & 0.466 & 0.432 & 0.492 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & energy & 0.464 & 0.424 & 0.495 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & mc\_entropy & 0.467 & 0.433 & 0.492 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & mc\_mutual\_info & 0.473 & 0.440 & 0.499 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & mahalanobis & 0.491 & 0.474 & 0.507 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & knn & 0.481 & 0.455 & 0.505 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & A\_wave & gda\_density & 0.493 & 0.474 & 0.509 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & msp & 0.500 & 0.498 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & softmax\_entropy & 0.500 & 0.498 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & energy & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & mc\_entropy & 0.500 & 0.499 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & mc\_mutual\_info & 0.500 & 0.499 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & mahalanobis & 0.501 & 0.500 & 0.501 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & knn & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & A\_wave & gda\_density & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & msp & 0.019 & 0.011 & 0.025 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & softmax\_entropy & 0.018 & 0.011 & 0.024 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & energy & 0.000 & 0.000 & 0.000 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & mc\_entropy & 0.104 & 0.091 & 0.118 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & mc\_mutual\_info & 0.147 & 0.133 & 0.159 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & mahalanobis & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & knn & 0.998 & 0.995 & 0.999 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & A\_wave & gda\_density & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & msp & 0.651 & 0.590 & 0.715 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & softmax\_entropy & 0.650 & 0.591 & 0.712 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & energy & 0.639 & 0.590 & 0.693 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & mc\_entropy & 0.658 & 0.599 & 0.719 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & mc\_mutual\_info & 0.706 & 0.647 & 0.766 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & mahalanobis & 0.836 & 0.752 & 0.903 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & knn & 0.776 & 0.726 & 0.825 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & A\_wave & gda\_density & 0.834 & 0.743 & 0.905 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & msp & 0.489 & 0.475 & 0.500 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & softmax\_entropy & 0.489 & 0.475 & 0.499 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & energy & 0.490 & 0.479 & 0.498 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & mc\_entropy & 0.489 & 0.476 & 0.499 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & mc\_mutual\_info & 0.491 & 0.476 & 0.503 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & mahalanobis & 0.498 & 0.489 & 0.510 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & knn & 0.494 & 0.485 & 0.502 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & A\_wave & gda\_density & 0.499 & 0.487 & 0.515 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & msp & 0.463 & 0.321 & 0.610 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & softmax\_entropy & 0.456 & 0.313 & 0.604 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & energy & 0.406 & 0.274 & 0.545 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & mc\_entropy & 0.457 & 0.313 & 0.605 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & mc\_mutual\_info & 0.484 & 0.338 & 0.634 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & mahalanobis & 0.497 & 0.313 & 0.680 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & knn & 0.433 & 0.289 & 0.578 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & A\_wave & gda\_density & 0.507 & 0.322 & 0.689 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & msp & 0.496 & 0.413 & 0.576 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & softmax\_entropy & 0.494 & 0.410 & 0.575 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & energy & 0.474 & 0.393 & 0.554 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & mc\_entropy & 0.494 & 0.410 & 0.576 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & mc\_mutual\_info & 0.493 & 0.408 & 0.575 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & mahalanobis & 0.602 & 0.487 & 0.710 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & knn & 0.547 & 0.460 & 0.634 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & A\_wave & gda\_density & 0.580 & 0.465 & 0.688 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & msp & 0.575 & 0.492 & 0.655 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & softmax\_entropy & 0.578 & 0.493 & 0.658 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & energy & 0.563 & 0.482 & 0.644 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & mc\_entropy & 0.577 & 0.491 & 0.657 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & mc\_mutual\_info & 0.564 & 0.477 & 0.646 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & mahalanobis & 0.734 & 0.638 & 0.815 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & knn & 0.670 & 0.594 & 0.741 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & A\_wave & gda\_density & 0.718 & 0.623 & 0.800 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & msp & 0.390 & 0.330 & 0.453 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & softmax\_entropy & 0.389 & 0.327 & 0.452 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & energy & 0.375 & 0.314 & 0.438 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & mc\_entropy & 0.391 & 0.329 & 0.455 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & mc\_mutual\_info & 0.406 & 0.341 & 0.471 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & mahalanobis & 0.539 & 0.449 & 0.629 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & knn & 0.443 & 0.372 & 0.516 \\
+cross\_database & DS-2 vs PTB-XL (detected peaks on BOTH sides, common pipeline) & R2\_strict & A\_wave & gda\_density & 0.526 & 0.431 & 0.621 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & msp & 0.510 & 0.502 & 0.520 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & softmax\_entropy & 0.510 & 0.501 & 0.520 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & energy & 0.510 & 0.501 & 0.520 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & mc\_entropy & 0.511 & 0.502 & 0.520 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.511 & 0.503 & 0.520 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & mahalanobis & 0.511 & 0.502 & 0.521 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & knn & 0.503 & 0.495 & 0.512 \\
+preprocessing\_sensitivity & default vs filter: none & R1\_original & C\_rr\_causal & gda\_density & 0.510 & 0.503 & 0.519 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & msp & 0.475 & 0.449 & 0.493 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & softmax\_entropy & 0.475 & 0.450 & 0.494 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & energy & 0.477 & 0.451 & 0.497 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & mc\_entropy & 0.475 & 0.450 & 0.492 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.472 & 0.448 & 0.489 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & mahalanobis & 0.495 & 0.486 & 0.503 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & knn & 0.502 & 0.489 & 0.517 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R1\_original & C\_rr\_causal & gda\_density & 0.495 & 0.485 & 0.504 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & msp & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & softmax\_entropy & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & energy & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & mc\_entropy & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & mahalanobis & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & knn & 0.502 & 0.501 & 0.503 \\
+preprocessing\_sensitivity & default vs resampling: linear & R1\_original & C\_rr\_causal & gda\_density & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & msp & 0.106 & 0.090 & 0.120 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & softmax\_entropy & 0.104 & 0.088 & 0.119 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & energy & 0.001 & 0.000 & 0.001 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & mc\_entropy & 0.303 & 0.270 & 0.336 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.366 & 0.344 & 0.387 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & mahalanobis & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & knn & 0.997 & 0.995 & 0.999 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R1\_original & C\_rr\_causal & gda\_density & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & msp & 0.606 & 0.556 & 0.660 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & softmax\_entropy & 0.606 & 0.557 & 0.661 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & energy & 0.615 & 0.568 & 0.669 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & mc\_entropy & 0.614 & 0.564 & 0.669 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.629 & 0.580 & 0.683 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & mahalanobis & 0.770 & 0.672 & 0.855 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & knn & 0.658 & 0.609 & 0.712 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R1\_original & C\_rr\_causal & gda\_density & 0.762 & 0.675 & 0.841 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & msp & 0.492 & 0.475 & 0.505 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & softmax\_entropy & 0.492 & 0.475 & 0.505 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & energy & 0.493 & 0.478 & 0.506 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & mc\_entropy & 0.493 & 0.476 & 0.506 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.494 & 0.478 & 0.507 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & mahalanobis & 0.510 & 0.502 & 0.518 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & knn & 0.507 & 0.496 & 0.517 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R1\_original & C\_rr\_causal & gda\_density & 0.509 & 0.502 & 0.518 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & msp & 0.443 & 0.301 & 0.587 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & softmax\_entropy & 0.443 & 0.301 & 0.587 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & energy & 0.440 & 0.307 & 0.578 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & mc\_entropy & 0.443 & 0.299 & 0.587 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.450 & 0.308 & 0.593 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & mahalanobis & 0.561 & 0.368 & 0.746 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & knn & 0.490 & 0.343 & 0.640 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R1\_original & C\_rr\_causal & gda\_density & 0.552 & 0.363 & 0.736 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & msp & 0.472 & 0.391 & 0.559 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & softmax\_entropy & 0.472 & 0.390 & 0.559 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & energy & 0.455 & 0.379 & 0.541 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & mc\_entropy & 0.474 & 0.391 & 0.561 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.479 & 0.397 & 0.564 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & mahalanobis & 0.605 & 0.488 & 0.710 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & knn & 0.524 & 0.436 & 0.614 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & gda\_density & 0.578 & 0.465 & 0.683 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & msp & 0.526 & 0.437 & 0.609 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & softmax\_entropy & 0.527 & 0.438 & 0.610 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & energy & 0.521 & 0.438 & 0.601 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & mc\_entropy & 0.527 & 0.437 & 0.610 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & mc\_mutual\_info & 0.525 & 0.438 & 0.608 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & mahalanobis & 0.670 & 0.564 & 0.767 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & knn & 0.588 & 0.501 & 0.671 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R1\_original & C\_rr\_causal & gda\_density & 0.654 & 0.547 & 0.748 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & msp & 0.512 & 0.503 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.512 & 0.503 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & energy & 0.512 & 0.503 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & mc\_entropy & 0.512 & 0.503 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.512 & 0.504 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & mahalanobis & 0.512 & 0.504 & 0.523 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & knn & 0.506 & 0.498 & 0.515 \\
+preprocessing\_sensitivity & default vs filter: none & R2\_strict & C\_rr\_causal & gda\_density & 0.511 & 0.504 & 0.521 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & msp & 0.472 & 0.444 & 0.490 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.473 & 0.444 & 0.491 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & energy & 0.474 & 0.445 & 0.493 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & mc\_entropy & 0.472 & 0.444 & 0.490 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.470 & 0.442 & 0.488 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & mahalanobis & 0.497 & 0.489 & 0.506 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & knn & 0.506 & 0.492 & 0.522 \\
+preprocessing\_sensitivity & default vs filter: 1-30 Hz & R2\_strict & C\_rr\_causal & gda\_density & 0.498 & 0.489 & 0.507 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & msp & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & energy & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & mc\_entropy & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & mahalanobis & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & knn & 0.502 & 0.501 & 0.503 \\
+preprocessing\_sensitivity & default vs resampling: linear & R2\_strict & C\_rr\_causal & gda\_density & 0.501 & 0.500 & 0.502 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & msp & 0.110 & 0.088 & 0.135 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.108 & 0.086 & 0.132 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & energy & 0.001 & 0.000 & 0.002 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & mc\_entropy & 0.274 & 0.237 & 0.314 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.356 & 0.324 & 0.391 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & mahalanobis & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & knn & 0.997 & 0.994 & 0.999 \\
+preprocessing\_sensitivity & default vs normalisation: z-score & R2\_strict & C\_rr\_causal & gda\_density & 1.000 & 1.000 & 1.000 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & msp & 0.606 & 0.559 & 0.662 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.607 & 0.560 & 0.662 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & energy & 0.616 & 0.568 & 0.673 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & mc\_entropy & 0.614 & 0.566 & 0.670 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.632 & 0.585 & 0.687 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & mahalanobis & 0.791 & 0.695 & 0.869 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & knn & 0.686 & 0.640 & 0.737 \\
+preprocessing\_sensitivity & default vs window: fixed 1.2 s & R2\_strict & C\_rr\_causal & gda\_density & 0.780 & 0.696 & 0.855 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & msp & 0.486 & 0.470 & 0.498 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.486 & 0.470 & 0.498 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & energy & 0.487 & 0.472 & 0.499 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & mc\_entropy & 0.487 & 0.471 & 0.499 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.489 & 0.472 & 0.500 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & mahalanobis & 0.509 & 0.501 & 0.516 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & knn & 0.502 & 0.490 & 0.513 \\
+preprocessing\_sensitivity & default vs R peaks: Pan-Tompkins & R2\_strict & C\_rr\_causal & gda\_density & 0.507 & 0.499 & 0.515 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & msp & 0.409 & 0.267 & 0.561 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.409 & 0.267 & 0.560 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & energy & 0.410 & 0.275 & 0.546 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & mc\_entropy & 0.409 & 0.267 & 0.560 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.416 & 0.274 & 0.564 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & mahalanobis & 0.525 & 0.334 & 0.714 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & knn & 0.453 & 0.301 & 0.608 \\
+heldout\_cohort\_heterogeneity & DS-2 half A vs half B (different held-out patients) & R2\_strict & C\_rr\_causal & gda\_density & 0.521 & 0.329 & 0.707 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & msp & 0.467 & 0.384 & 0.552 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.466 & 0.383 & 0.551 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & energy & 0.448 & 0.368 & 0.529 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & mc\_entropy & 0.468 & 0.385 & 0.553 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.475 & 0.393 & 0.556 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & mahalanobis & 0.621 & 0.510 & 0.725 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & knn & 0.531 & 0.438 & 0.620 \\
+cross\_database & DS-2 vs INCART (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & gda\_density & 0.593 & 0.482 & 0.696 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & msp & 0.517 & 0.427 & 0.605 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & softmax\_entropy & 0.518 & 0.428 & 0.606 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & energy & 0.509 & 0.424 & 0.591 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & mc\_entropy & 0.517 & 0.428 & 0.605 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & mc\_mutual\_info & 0.515 & 0.428 & 0.600 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & mahalanobis & 0.698 & 0.594 & 0.787 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & knn & 0.597 & 0.508 & 0.680 \\
+cross\_database & DS-2 vs SVDB (annotated peaks, same pipeline) & R2\_strict & C\_rr\_causal & gda\_density & 0.679 & 0.577 & 0.769 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & msp & 0.660 & 0.571 & 0.743 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & softmax\_entropy & 0.660 & 0.571 & 0.742 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & energy & 0.642 & 0.557 & 0.722 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & mc\_entropy & 0.662 & 0.573 & 0.744 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & mc\_mutual\_info & 0.669 & 0.582 & 0.749 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & mahalanobis & 0.746 & 0.638 & 0.840 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & knn & 0.746 & 0.660 & 0.823 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & A\_wave & gda\_density & 0.746 & 0.647 & 0.836 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & msp & 0.593 & 0.509 & 0.675 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & softmax\_entropy & 0.595 & 0.511 & 0.677 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & energy & 0.615 & 0.533 & 0.693 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & mc\_entropy & 0.597 & 0.513 & 0.679 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & mc\_mutual\_info & 0.596 & 0.511 & 0.679 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & mahalanobis & 0.733 & 0.611 & 0.838 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & knn & 0.730 & 0.634 & 0.814 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & gda\_density & 0.741 & 0.627 & 0.838 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & msp & 0.655 & 0.558 & 0.746 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & softmax\_entropy & 0.655 & 0.558 & 0.745 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & energy & 0.637 & 0.543 & 0.722 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & mc\_entropy & 0.657 & 0.561 & 0.748 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & mc\_mutual\_info & 0.666 & 0.572 & 0.756 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & mahalanobis & 0.768 & 0.663 & 0.861 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & knn & 0.765 & 0.677 & 0.846 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & gda\_density & 0.769 & 0.664 & 0.862 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & msp & 0.609 & 0.526 & 0.686 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & softmax\_entropy & 0.611 & 0.527 & 0.688 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & energy & 0.626 & 0.540 & 0.705 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & mc\_entropy & 0.613 & 0.528 & 0.691 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & mc\_mutual\_info & 0.614 & 0.530 & 0.692 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & mahalanobis & 0.754 & 0.632 & 0.862 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & knn & 0.760 & 0.662 & 0.847 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split A, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & gda\_density & 0.754 & 0.633 & 0.862 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & msp & 0.590 & 0.486 & 0.690 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & softmax\_entropy & 0.590 & 0.486 & 0.689 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & energy & 0.577 & 0.476 & 0.678 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & mc\_entropy & 0.591 & 0.488 & 0.690 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & mc\_mutual\_info & 0.593 & 0.491 & 0.690 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & mahalanobis & 0.733 & 0.616 & 0.835 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & knn & 0.711 & 0.601 & 0.808 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & A\_wave & gda\_density & 0.727 & 0.615 & 0.829 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & msp & 0.653 & 0.540 & 0.759 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & softmax\_entropy & 0.653 & 0.539 & 0.759 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & energy & 0.646 & 0.537 & 0.747 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & mc\_entropy & 0.650 & 0.543 & 0.750 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & mc\_mutual\_info & 0.641 & 0.542 & 0.733 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & mahalanobis & 0.717 & 0.598 & 0.826 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & knn & 0.749 & 0.655 & 0.834 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, unmatched & R2\_dedicated\_E4 & C\_rr\_causal & gda\_density & 0.709 & 0.592 & 0.816 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & msp & 0.597 & 0.477 & 0.700 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & softmax\_entropy & 0.596 & 0.477 & 0.699 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & energy & 0.582 & 0.467 & 0.687 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & mc\_entropy & 0.597 & 0.479 & 0.701 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & mc\_mutual\_info & 0.601 & 0.485 & 0.702 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & mahalanobis & 0.749 & 0.625 & 0.852 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & knn & 0.730 & 0.612 & 0.830 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & A\_wave & gda\_density & 0.753 & 0.632 & 0.854 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & msp & 0.654 & 0.531 & 0.770 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & softmax\_entropy & 0.654 & 0.531 & 0.770 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & energy & 0.649 & 0.532 & 0.759 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & mc\_entropy & 0.653 & 0.536 & 0.763 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & mc\_mutual\_info & 0.646 & 0.538 & 0.747 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & mahalanobis & 0.738 & 0.615 & 0.838 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & knn & 0.769 & 0.677 & 0.851 \\
+familiar\_vs\_unseen\_patient & familiar vs unseen patients, split B, normal\_beats\_only & R2\_dedicated\_E4 & C\_rr\_causal & gda\_density & 0.742 & 0.618 & 0.840 \\
+\hline
+\end{tabular}
+\end{table}

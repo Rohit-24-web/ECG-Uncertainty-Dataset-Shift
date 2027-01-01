@@ -1,0 +1,45 @@
+# Revision R2 configuration. Paths may be overridden by environment variables:
+#   ECG_PROJECT_DIR  -> paths.project_root
+#   ECG_DATA_ROOT    -> paths.data_root
+#   R1_SOURCE_DIR    -> paths.r1_source
+#   R1_OUTPUT_ROOT   -> paths.r1_outputs
+#   R2_OUTPUT_ROOT   -> paths.r2_outputs
+# "{project_root}" inside a path is replaced by paths.project_root.
+version: R2-2026.12.31
+
+paths:
+  project_root: "."  # Override via ECG_PROJECT_DIR environment variable
+  data_root: "{project_root}/data"
+  r1_source: "{project_root}/project_source/ecg_project_revision"
+  r1_outputs: "{project_root}/outputs/revision_r1"
+  previous_results: "{project_root}/previous_results"
+  old_outputs: "{project_root}/outputs"
+  r2_outputs: "{project_root}/outputs/revision_r2"
+  venv_python: "{project_root}/env/bin/python"
+
+data:
+  allow_download: false        # never download; R2 reads only what is on disk
+  ptbxl_max_records: 2000      # as R1 (config.data.ptbxl_ood_max_records)
+  ptbxl_beats_per_record: 5    # as R1 (config.data.ptbxl_ood_beats_per_record)
+  ptbxl_seed: 0
+
+run:
+  seeds_main: 10               # DS-1 -> DS-2 arms (R1 E2 used 10)
+  seeds_cv: 3                  # cross-validation (R1 E1 used 3)
+  seeds_aux: 5                 # swap, aggregation, detector, shift, E4 (R1 used 5)
+  n_boot: 5000                 # final bootstrap replicates (minimum allowed: 2000)
+  n_boot_min_final: 2000
+  ci_level: 0.95
+  bootstrap_seed: 20261231
+  num_workers: 0               # in-memory tensors: worker processes add nothing
+  hours: 0                     # 0 = no deadline. Otherwise stop STARTING new training
+                               # runs after this many hours (required work first).
+  min_free_disk_gb: 5
+
+smoke:                         # used only by --mode smoke_test; outputs are labelled SMOKE
+  epochs: 1
+  seeds: 1
+  n_boot: 200
+  mc_samples: 4
+  nested_configs: 1
+  records_seconds: 70

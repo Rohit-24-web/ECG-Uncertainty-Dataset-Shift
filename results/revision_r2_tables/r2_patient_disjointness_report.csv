@@ -1,0 +1,32 @@
+split,part_a,part_b,n_records_a,n_records_b,n_patients_a,n_patients_b,shared_records,shared_patients,shared_patient_ids,shared_record_ids,disjoint
+R2 strict DS-1 -> DS-2,train,val,17,4,17,4,0,0,,,True
+R2 strict DS-1 -> DS-2,train,test,17,21,17,21,0,0,,,True
+R2 strict DS-1 -> DS-2,val,test,4,21,4,21,0,0,,,True
+R2 strict swap DS-2 -> DS-1,train,val,16,5,16,5,0,0,,,True
+R2 strict swap DS-2 -> DS-1,train,test,16,21,16,21,0,0,,,True
+R2 strict swap DS-2 -> DS-1,val,test,5,21,5,21,0,0,,,True
+R2 strict CV fold 0,train,val,13,3,13,3,0,0,,,True
+R2 strict CV fold 0,train,test,13,5,13,5,0,0,,,True
+R2 strict CV fold 0,val,test,3,5,3,5,0,0,,,True
+R2 strict CV fold 1,train,val,14,3,14,3,0,0,,,True
+R2 strict CV fold 1,train,test,14,4,14,4,0,0,,,True
+R2 strict CV fold 1,val,test,3,4,3,4,0,0,,,True
+R2 strict CV fold 2,train,val,14,3,14,3,0,0,,,True
+R2 strict CV fold 2,train,test,14,4,14,4,0,0,,,True
+R2 strict CV fold 2,val,test,3,4,3,4,0,0,,,True
+R2 strict CV fold 3,train,val,14,3,14,3,0,0,,,True
+R2 strict CV fold 3,train,test,14,4,14,4,0,0,,,True
+R2 strict CV fold 3,val,test,3,4,3,4,0,0,,,True
+R2 strict CV fold 4,train,val,14,3,14,3,0,0,,,True
+R2 strict CV fold 4,train,test,14,4,14,4,0,0,,,True
+R2 strict CV fold 4,val,test,3,4,3,4,0,0,,,True
+R2 E2 patient-disjoint aggregation,train,val,56,10,33,7,0,0,,,True
+R2 E2 patient-disjoint aggregation,train,test_incart,56,30,33,13,0,0,,,True
+R2 E2 patient-disjoint aggregation,train,test_ds2,56,21,33,21,0,0,,,True
+R2 E2 patient-disjoint aggregation,train,test_svdb,56,78,33,78,0,0,,,True
+R2 E2 patient-disjoint aggregation,val,test_incart,10,30,7,13,0,0,,,True
+R2 E2 patient-disjoint aggregation,val,test_ds2,10,21,7,21,0,0,,,True
+R2 E2 patient-disjoint aggregation,val,test_svdb,10,78,7,78,0,0,,,True
+R2 E2 patient-disjoint aggregation,test_incart,test_ds2,30,21,13,21,0,0,,,True
+R2 E2 patient-disjoint aggregation,test_incart,test_svdb,30,78,13,78,0,0,,,True
+R2 E2 patient-disjoint aggregation,test_ds2,test_svdb,21,78,21,78,0,0,,,True
