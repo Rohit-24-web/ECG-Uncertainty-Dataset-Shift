@@ -27,6 +27,10 @@ All notable releases of `ECG-Uncertainty-Dataset-Shift` are documented here. Pre
 - Updated `PROJECT_VERSION`, `CITATION.cff`, `README.md`, `REPRODUCIBILITY.md`, `DATASET_SOURCES.md`, and `.gitignore` for Revision R2 (`v2.0.0`).
 - Historical R1 results (`results/round1_to_4_tables/`, `results/revision_r1_tables/`) are preserved intact and clearly marked as historical / superseded where patient overlap or CI-endpoint averaging occurred.
 
+### Reporting Corrections & Disclosures (No Numerical Changes)
+- Corrected the family description string for the 5 `r1_E3_swap_ds1_paired.csv` rows in `results/revision_r2_tables/r2_table11_audit.csv` and `results/revision_r2_tables/r2_rr_context_comparisons.csv` from `"8 comparisons, Holm over 8"` to `"7 comparisons, Holm over 7"` (matching the 7 actual rows in `r1_E3_swap_ds1_paired.csv`; original executed `e7_rr_context.py` and frozen protocols preserved verbatim; all numbers, p-values, and CIs unchanged).
+- Documented the separate deterministic bootstrap draw difference for nested-CV `E_ctx_causal` vs. `C_rr_causal` (`R2-E3` `p_holm = 0.9484103` vs. `R2-E7` `p_holm = 0.9172166`, identical point estimates; distinct `zlib.crc32`-derived RNG seeds from `ctx.boot_seed(*key, family)`). Identified `R2-E7` (`r2_rr_context_comparisons.csv`) as the source for manuscript Table 12.
+
 ### Excluded from Public Release
 - Internal agent prompt file, internal author manuscript edit checklist, workstation-specific artifact inventory paths, large prediction archives (`.npz`, `.csv.gz`, hosted on Figshare), model checkpoints (`.pt`), raw ECG waveforms, credentials, and private notes.
 

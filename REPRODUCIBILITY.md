@@ -106,6 +106,8 @@ python run_r2.py --mode required --stats-only
 ```
 Statistical methods are fully documented in `revision_r2/STATISTICAL_METHODS.md` and `results/revision_r2_tables/r2_statistical_methods.md`.
 
+> **Nested-CV bootstrap seed note (`E3` vs. `E7`):** `ctx.boot_seed(*key, family)` hashes `family` via `zlib.crc32` onto base seed `20261231`, so `R2-E3` (`family="E3 nested CV comparisons"`, `p_holm = 0.9484103`) and `R2-E7` (`family="R2 nested CV"`, `p_holm = 0.9172166`) use separate deterministic 5,000-replicate draws for the identical `E_ctx_causal` vs. `C_rr_causal` comparison (`diff = -0.044821`). **`R2-E7` (`r2_rr_context_comparisons.csv`) is the source for manuscript Table 12.**
+
 ### 9. Generate Tables, Figures, and Integrity Audit
 ```bash
 cd revision_r2

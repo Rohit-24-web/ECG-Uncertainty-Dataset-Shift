@@ -49,6 +49,8 @@ All numbers below come directly from `results/revision_r2_tables/` (5,000 patien
   - INCART: `108,735` beats (sensitivity `0.9644`, PPV `0.9928`)
   - SVDB: `116,353` beats (sensitivity `0.9941`, PPV `0.9944`)
 
+- **RR and context reporting notes:** Historical `r1_E3_swap_ds1_paired.csv` contains **7** comparisons (family label corrected from `8` to `7` in `r2_table11_audit.csv` and `r2_rr_context_comparisons.csv`; zero numerical changes; original executed source preserved). For `EXPLORATORY` nested-CV `E_ctx_causal` vs. `C_rr_causal`, `R2-E3` (`p_holm = 0.9484103`) and `R2-E7` (`p_holm = 0.9172166`) share identical point estimates (`diff = -0.044821`) but use separate deterministic bootstrap RNG draws; **`R2-E7` (`r2_rr_context_comparisons.csv`) is the source for manuscript Table 12.**
+
 Full report: [`results/revision_r2_tables/r2_final_results_report.md`](results/revision_r2_tables/r2_final_results_report.md).
 
 ---
